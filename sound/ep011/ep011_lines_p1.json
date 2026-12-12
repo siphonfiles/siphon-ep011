@@ -1,0 +1,172 @@
+[
+ {
+  "id": "t1",
+  "text": "One drop of blood. From the tip of your finger.",
+  "thomas": false
+ },
+ {
+  "id": "t2",
+  "text": "That was the promise. Hundreds of tests, from a single drop.",
+  "thomas": false
+ },
+ {
+  "id": "t3",
+  "text": "It built a company valued at about nine billion dollars.",
+  "thomas": false
+ },
+ {
+  "id": "t4",
+  "text": "In a new documentary, its founder says she never lied.",
+  "thomas": false
+ },
+ {
+  "id": "t5",
+  "text": "A jury heard something else.",
+  "thomas": false
+ },
+ {
+  "id": "t6",
+  "text": "Of about three hundred tests, the trial evidence showed just twelve ever ran on her machine.",
+  "thomas": false
+ },
+ {
+  "id": "t7",
+  "text": "This is what the documentary doesn't show you.",
+  "thomas": false
+ },
+ {
+  "id": "i1",
+  "text": "I'm Thomas Archer. This is the court record, not the movie.",
+  "thomas": true
+ },
+ {
+  "id": "i2",
+  "text": "Elizabeth Holmes was convicted, and her appeal failed.",
+  "thomas": true
+ },
+ {
+  "id": "i3",
+  "text": "Everything here is as of the thirteenth of December, twenty twenty-six.",
+  "thomas": false
+ },
+ {
+  "id": "m1",
+  "text": "In the next few minutes: the machine, the demos, the money, and what she says now.",
+  "thomas": false
+ },
+ {
+  "id": "a1",
+  "text": "Two thousand and three. Elizabeth Holmes is nineteen, a student at Stanford, and she starts a company.",
+  "thomas": false
+ },
+ {
+  "id": "a2",
+  "text": "Soon, she drops out to run it. She calls it Theranos.",
+  "thomas": false
+ },
+ {
+  "id": "a3",
+  "text": "The idea is simple, and it is huge. No needles in the arm. No vials.",
+  "thomas": false
+ },
+ {
+  "id": "a4",
+  "text": "A few drops from a finger, into a small machine, and the results come back fast and cheap.",
+  "thomas": false
+ },
+ {
+  "id": "a4b",
+  "text": "To see why that sounded like magic, think about a normal blood test.",
+  "thomas": false
+ },
+ {
+  "id": "a4c",
+  "text": "A nurse finds a vein, and fills a few tubes. Several millilitres of blood.",
+  "thomas": false
+ },
+ {
+  "id": "a4d",
+  "text": "A finger prick gives you a tiny fraction of that. Fewer molecules to measure, and a weaker signal.",
+  "thomas": false
+ },
+ {
+  "id": "a4e",
+  "text": "Doing hundreds of tests on that would have changed medicine. If it worked.",
+  "thomas": false
+ },
+ {
+  "id": "a5",
+  "text": "Investors pour in about nine hundred and forty-five million dollars.",
+  "thomas": false
+ },
+ {
+  "id": "a6",
+  "text": "Former cabinet secretaries join her board. Walgreens puts her tests in its stores.",
+  "thomas": false
+ },
+ {
+  "id": "a6b",
+  "text": "The company keeps almost everything secret. Even many of its own staff don't see the whole picture.",
+  "thomas": false
+ },
+ {
+  "id": "a7",
+  "text": "By twenty fourteen, she is on magazine covers, called the youngest self-made woman billionaire.",
+  "thomas": false
+ },
+ {
+  "id": "a8",
+  "text": "There was just one problem.",
+  "thomas": false
+ },
+ {
+  "id": "a9",
+  "text": "The court record says the machine couldn't do what she said.",
+  "thomas": true
+ },
+ {
+  "id": "b1",
+  "text": "The machine had a name. The Edison.",
+  "thomas": false
+ },
+ {
+  "id": "b2",
+  "text": "Theranos worked on about three hundred tests for small blood samples.",
+  "thomas": false
+ },
+ {
+  "id": "b3",
+  "text": "According to the appeals court, only twelve of them were ever run on the Edison.",
+  "thomas": false
+ },
+ {
+  "id": "b4",
+  "text": "The rest went to machines made by other companies. Some of them quietly modified.",
+  "thomas": false
+ },
+ {
+  "id": "b5",
+  "text": "So what happened when important visitors came to see it work?",
+  "thomas": false
+ },
+ {
+  "id": "b6",
+  "text": "The court says the Edison would run something called a null protocol.",
+  "thomas": false
+ },
+ {
+  "id": "b7",
+  "text": "It looked busy. It tested nothing.",
+  "thomas": false
+ },
+ {
+  "id": "b8",
+  "text": "And the visitor's sample was taken away, and run in secret on someone else's machine.",
+  "thomas": false
+ },
+ {
+  "id": "b9",
+  "text": "Then there were the reports.",
+  "thomas": true
+ }
+]
