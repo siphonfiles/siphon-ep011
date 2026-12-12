@@ -153,6 +153,21 @@ elif THEME == "ep009":
     SERIF = os.environ.get("SIPHON_SERIF", "Inter")
 
 
+# SIPHON_THEME=ep011 (Elizabeth Holmes, "the record"): teal-black clinical background, cold cyan accent (lab light),
+# blood red only for the drop and for what investors were told; backdrop: a faint 96-well sample plate on the right
+# with a slow scan line, and a thin record-paper margin on the left. Archivo Narrow / Red Hat Mono / Newsreader (OFL).
+elif THEME == "ep011":
+    BG = (0x0A / 255, 0x13 / 255, 0x16 / 255)
+    AMBER = (0x4F / 255, 0xC3 / 255, 0xC8 / 255)
+    INK = (0xE9 / 255, 0xF0 / 255, 0xF1 / 255)
+    GREY = (0x8A / 255, 0x9A / 255, 0xA0 / 255)
+    DIM = (0x16 / 255, 0x23 / 255, 0x2A / 255)
+    RED = (0xE0 / 255, 0x28 / 255, 0x3E / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Archivo Narrow")
+    MONO = os.environ.get("SIPHON_MONO", "Red Hat Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Newsreader")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -658,6 +673,36 @@ def backdrop_staves(ctx, t):
 
 
 
+def backdrop_plate(ctx, t):
+    """ep011 backdrop: a faint 96-well plate on the right (12 x 8), a slow scan line, one well that stays red."""
+    ctx.save()
+    x0, y0, step, r = W - 560, 170, 46, 15
+    scan = (t * 22.0) % (12 * step + 200) - 100
+    for i in range(12):
+        for j in range(8):
+            x, y = x0 + i * step, y0 + j * step
+            near = max(0.0, 1.0 - abs(x - (x0 + scan)) / 70.0)
+            ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.045 + 0.06 * near)
+            ctx.set_line_width(1.5)
+            ctx.arc(x, y, r, 0, 2 * math.pi)
+            ctx.stroke()
+    ctx.set_source_rgba(RED[0], RED[1], RED[2], 0.10)
+    ctx.arc(x0 + 7 * step, y0 + 3 * step, r - 3, 0, 2 * math.pi)
+    ctx.fill()
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.05)
+    ctx.rectangle(x0 + scan - 1, y0 - 40, 2, 8 * step + 30)
+    ctx.fill()
+    off = (t * 5.0) % 48
+    ctx.set_line_width(1.0)
+    for k in range(-1, H // 48 + 2):
+        y = k * 48 - off
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.025)
+        ctx.move_to(60, y)
+        ctx.line_to(x0 - 80, y)
+        ctx.stroke()
+    ctx.restore()
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -686,6 +731,8 @@ def _render_frame(i):
         backdrop_dial(ctx, t)
     elif THEME == "ep009":
         backdrop_staves(ctx, t)
+    elif THEME == "ep011":
+        backdrop_plate(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
