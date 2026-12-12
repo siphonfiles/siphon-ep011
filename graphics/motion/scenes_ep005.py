@@ -903,13 +903,13 @@ def statement_v(ctx, t, d, line, color=INK, v=0):
         _bar(ctx, W / 2 - 60, H - 220, 120, 2, a * 0.7, GREY)
 
 
-def countdown_v(ctx, t, d, label, sub=None, v=0):
+def countdown_v(ctx, t, d, label, sub=None, v=0, kicker="T-MINUS"):
     """Three different T-minus cards."""
     if v == 0:
         return S_countdown(ctx, t, d, label, sub)
     a = fade_io(t, d, 0.15, 0.25)
     if v == 1:      # flip-clock tiles
-        _mono(ctx, "T-MINUS", W / 2, 360, a, AMBER, 36, "center", 14)
+        _mono(ctx, kicker, W / 2, 360, a, AMBER, 36, "center", 14)
         chars = list(label)
         tw = 130 if len(chars) <= 8 else 104
         widths = [(tw + 16) if ch != " " else 50 for ch in chars]
@@ -939,7 +939,7 @@ def countdown_v(ctx, t, d, label, sub=None, v=0):
         ctx.new_path()
         ctx.arc(cx, cy, r, -math.pi / 2, -math.pi / 2 + 2 * math.pi * (1 - u) + 0.001)
         ctx.stroke()
-        _mono(ctx, "T-MINUS", cx, cy - 70, a, AMBER, 30, "center", 12)
+        _mono(ctx, kicker, cx, cy - 70, a, AMBER, 30, "center", 12)
         sz = _fit(ctx, label, MONO, 140, 420)
         text(ctx, label, cx, cy + 50, INK, a, align="center", face=MONO, size=sz)
         if sub:

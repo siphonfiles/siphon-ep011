@@ -313,7 +313,7 @@ def build(tl):
                source="[S23]"),
         ST("His grandfather stood by Holmes.", S.GREY, v=5))
     L("d3", IL("d3_empty_lab", "in", statement="Within three years, gone.", source="[S24]"))
-    L("d4", P(S.countdown, label="MARCH 2018", sub="THE SEC · “A MASSIVE FRAUD”"),
+    L("d4", P(S.countdown, label="MARCH 2018", sub="THE SEC · “A MASSIVE FRAUD”", kicker="CHARGED"),
         ST("Charged by the regulator.", S.GREY, v=0))
     L("d4b", P(N.count_up, v=2, value=700, prefix="$", suffix="M+", caption="RAISED ON EXAGGERATED CLAIMS · PER THE SEC",
                count_for=0.9, source="[S2]"))
@@ -332,7 +332,7 @@ def build(tl):
                                                                 ("WALGREENS + SAFEWAY", 54.5, "ABOUT")],
                total_line="$452M", source="[S11]"),
         ST("Shared with Balwani.", S.GREY, v=3))
-    L("d9", P(E.countdown_v, v=0, label="155 MONTHS", sub="BALWANI · ALMOST 13 YEARS"))
+    L("d9", P(E.countdown_v, v=0, label="155 MONTHS", sub="BALWANI · ALMOST 13 YEARS", kicker="HIS SENTENCE"))
     L("d10", P(E.quote_v, v=1, quote="Half-truths and outright lies.", who="NINTH CIRCUIT · 2025", source="[S11]"),
         P(S.timeline, title="THE APPEAL", points=[("2022", "Convicted"), ("2025", "Upheld"), ("2026", "Final")]))
     L("d10b", P(S.explainer, name="The Supreme Court", lines=[(0.3, "Balwani: asks it to hear his case"),
@@ -363,7 +363,7 @@ def build(tl):
     TH("e8", "The verdict isn't a view.")
     L("e9", ST("One more scene.", S.GREY, v=3), IL("e9_new_lab_bench", "in", kicker="BILLY EVANS · HER HUSBAND",
                                                   statement="A blood testing start-up."))
-    L("e10", P(E.quote_v, v=4, quote="Theranos two point oh.", who="BILLY EVANS · IN THE FILM", source="[S17][S19]"))
+    L("e10", P(E.quote_v, v=4, quote="Theranos 2.0.", who="BILLY EVANS · IN THE FILM", source="[S17][S19]"))
     L("e11", P(E.explainer_v, v=4, name="HIS COMPANY SAYS", lines=[(0.3, "Holmes has nothing to do with it")],
                source="[S19]"))
     CH(cards[6], s("f1"), N.chapter_label, v=0, title="Where it stands", kicker="AS OF 13 DECEMBER 2026")
@@ -380,7 +380,7 @@ def build(tl):
     L("f5", IL("f2_prison_camp", "in", kicker="PROJECTED RELEASE", statement="February 2030.", source="[S14]"))
     L("f6", IL("f6_texas_road", "right", kicker="AUGUST 2027", statement="A halfway house in Austin, Texas.",
                source="[S14]"),
-        P(E.countdown_v, v=1, label="AUG 2027", sub="AUSTIN · TEXAS"))
+        P(E.countdown_v, v=1, label="AUG 2027", sub="AUSTIN · TEXAS", kicker="HALFWAY HOUSE"))
     L("f7", P(N.paper_note, v=1, title="A REQUEST TO THE PRESIDENT", items=[(0.3, "Commute the sentence")],
               stamp="PENDING", stamp_at=1.4, source="[S15]"))
     L("f8", ST("As of this video: still pending.", S.AMBER, v=1))

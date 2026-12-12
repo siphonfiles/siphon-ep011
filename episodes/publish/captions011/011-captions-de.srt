@@ -1,0 +1,523 @@
+1
+00:00:01,200 --> 00:00:03,956
+Ein Tropfen Blut. Aus der Fingerkuppe.
+
+2
+00:00:04,656 --> 00:00:07,879
+Das war das Versprechen. Hunderte Tests aus einem einzigen Tropfen.
+
+3
+00:00:08,479 --> 00:00:11,303
+Daraus wurde eine Firma mit einem Wert von rund 9 Milliarden Dollar.
+
+4
+00:00:12,103 --> 00:00:15,121
+In einer neuen Doku sagt ihre Gründerin, sie habe nie gelogen.
+
+5
+00:00:15,721 --> 00:00:17,183
+Eine Jury hörte etwas anderes.
+
+6
+00:00:18,083 --> 00:00:23,119
+Von rund 300 Tests liefen laut Beweisen im Prozess nur 12 je auf ihrem Gerät.
+
+7
+00:00:23,819 --> 00:00:25,745
+Das zeigt Ihnen die Doku nicht.
+
+8
+00:00:31,595 --> 00:00:34,714
+Ich bin Thomas Archer. Das ist die Gerichtsakte, nicht der Film.
+
+9
+00:00:35,214 --> 00:00:38,166
+Elizabeth Holmes wurde verurteilt, und ihre Berufung scheiterte.
+
+10
+00:00:38,966 --> 00:00:43,062
+Alles hier ist auf dem Stand vom 13. Dezember 2026.
+
+11
+00:00:43,762 --> 00:00:48,782
+In den nächsten Minuten: das Gerät, die Vorführungen, das Geld und was sie heute sagt.
+
+12
+00:00:52,382 --> 00:00:57,991
+2003. Elizabeth Holmes ist 19, studiert in Stanford und gründet eine Firma.
+
+13
+00:00:58,590 --> 00:01:01,917
+Bald bricht sie das Studium ab, um sie zu leiten. Sie nennt sie Theranos.
+
+14
+00:01:02,617 --> 00:01:07,075
+Die Idee ist einfach und gewaltig. Keine Nadel im Arm. Keine Röhrchen.
+
+15
+00:01:07,675 --> 00:01:10,325
+Ein paar Tropfen aus dem Finger in ein kleines Gerät,
+
+16
+00:01:10,365 --> 00:01:12,663
+und die Ergebnisse kommen schnell und billig.
+
+17
+00:01:13,462 --> 00:01:17,039
+Warum das wie Zauberei klang? Denken Sie an einen normalen Bluttest.
+
+18
+00:01:17,540 --> 00:01:21,335
+Eine Pflegekraft sucht eine Vene und füllt ein paar Röhrchen. Mehrere Milliliter Blut.
+
+19
+00:01:21,935 --> 00:01:24,544
+Ein Fingerstich liefert nur einen winzigen Bruchteil davon.
+
+20
+00:01:24,584 --> 00:01:27,178
+Weniger Moleküle zum Messen, ein schwächeres Signal.
+
+21
+00:01:27,878 --> 00:01:31,443
+Hunderte Tests daraus hätten die Medizin verändert. Wenn es funktioniert hätte.
+
+22
+00:01:32,244 --> 00:01:35,335
+Investoren stecken rund 945 Millionen Dollar hinein.
+
+23
+00:01:36,035 --> 00:01:38,344
+Ehemalige Minister sitzen in ihrem Aufsichtsgremium.
+
+24
+00:01:38,384 --> 00:01:40,566
+Walgreens bietet ihre Tests in seinen Filialen an.
+
+25
+00:01:41,166 --> 00:01:43,431
+Die Firma hält fast alles geheim.
+
+26
+00:01:43,471 --> 00:01:46,420
+Selbst viele eigene Mitarbeiter sehen nicht das ganze Bild.
+
+27
+00:01:47,120 --> 00:01:52,277
+2014 ist sie auf Titelseiten, genannt die jüngste Selfmade-Milliardärin.
+
+28
+00:01:53,177 --> 00:01:54,275
+Es gab nur ein Problem.
+
+29
+00:01:54,875 --> 00:01:57,626
+Laut Gerichtsakte konnte das Gerät nicht, was sie behauptete.
+
+30
+00:02:01,227 --> 00:02:03,366
+Das Gerät hatte einen Namen. Der Edison.
+
+31
+00:02:03,966 --> 00:02:07,651
+Theranos arbeitete an rund 300 Tests für kleine Blutproben.
+
+32
+00:02:08,251 --> 00:02:12,144
+Laut Berufungsgericht liefen nur 12 davon je auf dem Edison.
+
+33
+00:02:12,844 --> 00:02:15,576
+Der Rest lief auf Geräten anderer Hersteller.
+
+34
+00:02:15,616 --> 00:02:17,279
+Einige davon heimlich umgebaut.
+
+35
+00:02:18,079 --> 00:02:21,106
+Was passierte also, wenn wichtige Besucher es in Aktion sehen wollten?
+
+36
+00:02:21,805 --> 00:02:25,227
+Laut Gericht lief auf dem Edison dann ein sogenanntes Null-Protokoll.
+
+37
+00:02:25,727 --> 00:02:27,887
+Es wirkte beschäftigt. Es testete nichts.
+
+38
+00:02:28,587 --> 00:02:30,643
+Und die Probe des Besuchers wurde weggebracht
+
+39
+00:02:30,683 --> 00:02:32,989
+und heimlich auf dem Gerät eines anderen Herstellers analysiert.
+
+40
+00:02:33,990 --> 00:02:35,260
+Dann waren da die Berichte.
+
+41
+00:02:35,960 --> 00:02:40,595
+Investoren wurden Studien mit Logos großer Pharmakonzerne gezeigt. Pfizer.
+
+42
+00:02:40,635 --> 00:02:42,516
+GlaxoSmithKline. Schering-Plough.
+
+43
+00:02:43,216 --> 00:02:46,365
+Diese Firmen sagten, sie hätten die Technik nie bestätigt.
+
+44
+00:02:46,405 --> 00:02:47,973
+Und den Logos nie zugestimmt.
+
+45
+00:02:48,673 --> 00:02:50,894
+Holmes gab zu, die Logos selbst eingefügt zu haben.
+
+46
+00:02:51,695 --> 00:02:55,476
+Investoren hörten auch, das Militär setze die Geräte im Einsatz ein.
+
+47
+00:02:56,076 --> 00:02:58,320
+Der frühere Verteidigungsminister James Mattis
+
+48
+00:02:58,360 --> 00:03:01,972
+sagte aus, der Edison sei bei keinem einzigen Soldaten eingesetzt worden.
+
+49
+00:03:02,772 --> 00:03:05,527
+Und in einem Gespräch mit Investoren im Dezember 2013
+
+50
+00:03:05,567 --> 00:03:08,787
+schilderte Holmes eine Zusammenarbeit mit Spezialeinheiten.
+
+51
+00:03:09,488 --> 00:03:12,598
+Dann Walgreens. Investoren hörten, die Partnerschaft wachse.
+
+52
+00:03:13,098 --> 00:03:15,584
+Laut Gericht schrumpfte sie in Wahrheit.
+
+53
+00:03:18,984 --> 00:03:19,980
+Jetzt folgen wir dem Geld.
+
+54
+00:03:20,679 --> 00:03:24,452
+2012 und 2013 hatte Theranos überhaupt keinen Umsatz.
+
+55
+00:03:25,053 --> 00:03:28,523
+Sie verlor 57 Millionen Dollar, dann 92 Millionen.
+
+56
+00:03:29,222 --> 00:03:34,600
+Ende 2013 waren noch 15 Millionen Dollar übrig, und sie verbrannte bis zu 2 Millionen pro Woche.
+
+57
+00:03:35,301 --> 00:03:37,490
+Genau dann kam das große neue Geld.
+
+58
+00:03:38,190 --> 00:03:43,561
+Einem Investor wurde für 2015 ein Gewinn von 230 Millionen Dollar in Aussicht gestellt.
+
+59
+00:03:44,261 --> 00:03:47,974
+Einem anderen wurden 200 Millionen Dollar Umsatz mit dem Verteidigungsministerium genannt.
+
+60
+00:03:48,774 --> 00:03:52,376
+Was meldete Theranos dem Finanzamt für 2015 tatsächlich?
+
+61
+00:03:53,276 --> 00:03:55,741
+Einnahmen von rund 1,9 Millionen Dollar.
+
+62
+00:03:56,741 --> 00:04:00,012
+Das Berufungsgericht nannte das Versprechen nichts als eine Fata Morgana.
+
+63
+00:04:00,812 --> 00:04:02,921
+Stellen Sie beide Zahlen nebeneinander.
+
+64
+00:04:02,961 --> 00:04:05,134
+Ein versprochener Gewinn von 230 Millionen Dollar.
+
+65
+00:04:05,174 --> 00:04:07,388
+Echte Einnahmen unter 2 Millionen Dollar.
+
+66
+00:04:08,188 --> 00:04:10,245
+Um diese Lücke ging es in dem Fall.
+
+67
+00:04:10,285 --> 00:04:13,780
+Nicht um eine schlechte Wette auf neue Technik. Sondern darum, was Investoren gesagt wurde.
+
+68
+00:04:14,580 --> 00:04:16,915
+Bisher: ein Gerät, auf dem 12 Tests liefen,
+
+69
+00:04:16,955 --> 00:04:20,188
+Vorführungen, die nichts testeten, und das Geld ging aus.
+
+70
+00:04:20,888 --> 00:04:23,871
+Die nächste Frage ist die, um die sich jeder Betrugsfall dreht.
+
+71
+00:04:23,911 --> 00:04:25,779
+Wer wusste es, und was wurde ihnen gesagt?
+
+72
+00:04:29,379 --> 00:04:33,264
+2015 beginnt ein Reporter des Wall Street Journal Fragen zu stellen.
+
+73
+00:04:33,864 --> 00:04:37,522
+Eine der Quellen ist ein junger Theranos-Mitarbeiter, Tyler Shultz.
+
+74
+00:04:38,023 --> 00:04:42,416
+Sein Großvater, der frühere Außenminister George Shultz, saß in ihrem Gremium.
+
+75
+00:04:43,016 --> 00:04:45,802
+Tyler sagte seinem Großvater, die Tests funktionierten nicht.
+
+76
+00:04:45,842 --> 00:04:47,687
+Sein Großvater hielt zu Holmes.
+
+77
+00:04:48,487 --> 00:04:51,176
+Innerhalb von drei Jahren ist die Firma weg.
+
+78
+00:04:51,977 --> 00:04:57,173
+Im März 2018 wirft die SEC Holmes einen, wie sie es nennt, massiven Betrug vor.
+
+79
+00:04:57,673 --> 00:05:01,973
+Über 700 Millionen Dollar seien mit übertriebenen Angaben eingesammelt worden.
+
+80
+00:05:02,473 --> 00:05:05,052
+Sie einigt sich, ohne etwas zuzugeben oder zu bestreiten.
+
+81
+00:05:05,092 --> 00:05:08,663
+500.000 Dollar Strafe, und sie gibt die Kontrolle über die Firma ab.
+
+82
+00:05:09,463 --> 00:05:12,084
+Drei Monate später erheben Bundesanwälte Anklage gegen sie
+
+83
+00:05:12,124 --> 00:05:14,576
+und gegen ihren früheren Geschäftspartner Sunny Balwani.
+
+84
+00:05:15,376 --> 00:05:21,086
+Januar 2022. Die Jury spricht Holmes in vier Punkten des Betrugs an Investoren schuldig.
+
+85
+00:05:21,687 --> 00:05:24,063
+In den Anklagepunkten zu Patienten wird sie freigesprochen.
+
+86
+00:05:24,862 --> 00:05:30,434
+Das Urteil: elf Jahre und drei Monate. Und 452 Millionen Dollar Rückzahlung.
+
+87
+00:05:31,034 --> 00:05:33,151
+Das meiste davon geht an 12 Investoren.
+
+88
+00:05:33,191 --> 00:05:36,237
+Rund 54 Millionen Dollar gehen an Walgreens und Safeway.
+
+89
+00:05:36,937 --> 00:05:39,068
+Balwani bekommt fast 13 Jahre.
+
+90
+00:05:39,768 --> 00:05:40,931
+Ihre Berufung scheitert.
+
+91
+00:05:40,971 --> 00:05:46,914
+2025 nennt das Berufungsgericht die Angaben der Firma Halbwahrheiten und glatte Lügen.
+
+92
+00:05:47,613 --> 00:05:50,878
+Balwani hat nun den Supreme Court gebeten, seinen Fall anzunehmen.
+
+93
+00:05:50,918 --> 00:05:53,006
+Holmes ist nicht Teil dieses Antrags.
+
+94
+00:05:56,406 --> 00:05:58,563
+Warum reden also alle wieder über sie?
+
+95
+00:05:59,363 --> 00:06:03,495
+Diesen Herbst lief eine Doku im Kino an. You Can See Everything.
+
+96
+00:06:04,096 --> 00:06:07,299
+Gedreht wurde in ihrem Haus, in den Wochen, bevor sie ins Gefängnis ging.
+
+97
+00:06:07,799 --> 00:06:12,418
+34 Tage Kameras im Haus. Ihr Mann. Ihre zwei kleinen Kinder.
+
+98
+00:06:13,019 --> 00:06:15,948
+Premiere war im September, beim Festival in Telluride,
+
+99
+00:06:15,988 --> 00:06:17,725
+und im Oktober kam sie in die Kinos.
+
+100
+00:06:18,524 --> 00:06:20,112
+Darin sagt sie, sie habe nie gelogen.
+
+101
+00:06:20,152 --> 00:06:22,199
+Sie habe immer gesagt, was sie glaubte.
+
+102
+00:06:23,000 --> 00:06:27,415
+Der Film zeigt eine Mutter, eine Familie und eine Frau, die noch an die Idee glaubt.
+
+103
+00:06:28,115 --> 00:06:31,963
+Was er Ihnen nicht vorlegt, sind die Beweise. Die 12 Tests.
+
+104
+00:06:32,003 --> 00:06:33,711
+Das Null-Protokoll. Die Logos.
+
+105
+00:06:34,511 --> 00:06:38,748
+Tyler Shultz, der Whistleblower, sagt, sie lüge immer noch. Das ist seine Meinung.
+
+106
+00:06:39,347 --> 00:06:44,355
+Mehrere Kritiker machen einen engeren Punkt. Der Film ist ein Porträt. Kein neuer Prozess.
+
+107
+00:06:45,256 --> 00:06:48,537
+Das Urteil ist keine Meinung. Es wurde in der Berufung bestätigt.
+
+108
+00:06:49,437 --> 00:06:50,996
+Und es gibt noch eine Szene.
+
+109
+00:06:51,036 --> 00:06:54,519
+Ihr Mann, Billy Evans, hat ein eigenes Bluttest-Start-up.
+
+110
+00:06:55,118 --> 00:06:57,651
+Im Film nennt er es Theranos 2.0.
+
+111
+00:06:58,351 --> 00:07:00,932
+Seine Firma sagt, Holmes habe nichts damit zu tun.
+
+112
+00:07:04,332 --> 00:07:05,602
+So ist der Stand.
+
+113
+00:07:06,303 --> 00:07:09,339
+Im März dieses Jahres verkürzte der Richter ihre Strafe um ein Jahr,
+
+114
+00:07:09,379 --> 00:07:11,430
+nach einer Regel für Ersttäter.
+
+115
+00:07:12,029 --> 00:07:15,080
+Er schrieb, das schmälere nicht das enorme Ausmaß ihrer Taten.
+
+116
+00:07:15,780 --> 00:07:17,062
+Die Anklage hatte widersprochen.
+
+117
+00:07:17,102 --> 00:07:20,381
+Sie habe nie Verantwortung für den Betrug übernommen.
+
+118
+00:07:21,182 --> 00:07:24,739
+Ihr voraussichtliches Entlassungsdatum ist jetzt Februar 2030.
+
+119
+00:07:25,339 --> 00:07:30,328
+Im August 2027 soll sie in ein Übergangshaus in Austin, Texas, wechseln.
+
+120
+00:07:31,029 --> 00:07:33,766
+Sie hat auch den Präsidenten gebeten, ihre Strafe umzuwandeln.
+
+121
+00:07:34,266 --> 00:07:37,925
+Zum Zeitpunkt dieses Videos ist der Antrag noch offen.
+
+122
+00:07:38,625 --> 00:07:41,403
+Ihr Online-Post war kurz. Das ist noch nicht vorbei.
+
+123
+00:07:42,203 --> 00:07:47,278
+Und das Geld? Ein Richter ordnete 452 Millionen Dollar Wiedergutmachung an.
+
+124
+00:07:47,878 --> 00:07:51,116
+Die Anklage sagte dem Gericht, sie habe sehr wenig davon zurückgezahlt.
+
+125
+00:07:54,516 --> 00:07:56,151
+Ein Tropfen Blut ist eine kleine Sache.
+
+126
+00:07:56,191 --> 00:07:57,713
+Aber er trägt viel Vertrauen.
+
+127
+00:07:58,613 --> 00:08:03,347
+Patienten vertrauten dem Ergebnis. Investoren den Zahlen. Eine Jury sah sich beides an.
+
+128
+00:08:04,347 --> 00:08:07,131
+Sie können den Film sehen. Sie können auch die Akte lesen.
+
+129
+00:08:08,031 --> 00:08:10,391
+Nichts davon ist medizinische oder finanzielle Beratung.
+
+130
+00:08:10,431 --> 00:08:12,122
+Die Quellen stehen in der Beschreibung.
+
+131
+00:08:13,122 --> 00:08:15,535
+Ich bin Thomas Archer. Das ist Siphon Files.

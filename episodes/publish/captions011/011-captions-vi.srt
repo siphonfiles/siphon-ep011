@@ -1,0 +1,523 @@
+1
+00:00:01,200 --> 00:00:03,956
+Một giọt máu. Từ đầu ngón tay bạn.
+
+2
+00:00:04,656 --> 00:00:07,879
+Đó là lời hứa. Hàng trăm xét nghiệm, chỉ từ một giọt.
+
+3
+00:00:08,479 --> 00:00:11,303
+Nó dựng nên một công ty được định giá khoảng 9 tỷ đô la.
+
+4
+00:00:12,103 --> 00:00:15,121
+Trong một phim tài liệu mới, nhà sáng lập nói bà chưa bao giờ nói dối.
+
+5
+00:00:15,721 --> 00:00:17,183
+Bồi thẩm đoàn đã nghe một điều khác.
+
+6
+00:00:18,083 --> 00:00:23,119
+Trong khoảng 300 xét nghiệm, bằng chứng tại tòa cho thấy chỉ 12 từng chạy trên máy của bà.
+
+7
+00:00:23,819 --> 00:00:25,745
+Đây là điều bộ phim không cho bạn thấy.
+
+8
+00:00:31,595 --> 00:00:34,714
+Tôi là Thomas Archer. Đây là hồ sơ tòa án, không phải bộ phim.
+
+9
+00:00:35,214 --> 00:00:38,166
+Elizabeth Holmes đã bị kết án, và đơn kháng cáo của bà thất bại.
+
+10
+00:00:38,966 --> 00:00:43,062
+Mọi thông tin ở đây tính đến ngày 13 tháng 12 năm 2026.
+
+11
+00:00:43,762 --> 00:00:48,782
+Trong vài phút tới: cỗ máy, các buổi trình diễn, tiền bạc, và những gì bà nói bây giờ.
+
+12
+00:00:52,382 --> 00:00:57,991
+Năm 2003. Elizabeth Holmes 19 tuổi, là sinh viên Stanford, và bà lập một công ty.
+
+13
+00:00:58,590 --> 00:01:01,917
+Chẳng bao lâu, bà bỏ học để điều hành nó. Bà đặt tên là Theranos.
+
+14
+00:01:02,617 --> 00:01:07,075
+Ý tưởng đơn giản, và rất lớn. Không kim vào tay. Không ống nghiệm.
+
+15
+00:01:07,675 --> 00:01:10,325
+Vài giọt từ ngón tay, vào một chiếc máy nhỏ,
+
+16
+00:01:10,365 --> 00:01:12,663
+và kết quả có nhanh, lại rẻ.
+
+17
+00:01:13,462 --> 00:01:17,039
+Để hiểu vì sao nghe như phép màu, hãy nghĩ tới một lần xét nghiệm máu bình thường.
+
+18
+00:01:17,540 --> 00:01:21,335
+Y tá tìm tĩnh mạch và lấy đầy vài ống. Vài mililit máu.
+
+19
+00:01:21,935 --> 00:01:24,544
+Chích đầu ngón tay chỉ cho một phần rất nhỏ trong số đó.
+
+20
+00:01:24,584 --> 00:01:27,178
+Ít phân tử hơn để đo, và tín hiệu yếu hơn.
+
+21
+00:01:27,878 --> 00:01:31,443
+Làm hàng trăm xét nghiệm từ chừng đó máu sẽ thay đổi y học. Nếu nó hoạt động.
+
+22
+00:01:32,244 --> 00:01:35,335
+Các nhà đầu tư rót vào khoảng 945 triệu đô la.
+
+23
+00:01:36,035 --> 00:01:38,344
+Các cựu bộ trưởng vào hội đồng quản trị của bà.
+
+24
+00:01:38,384 --> 00:01:40,566
+Walgreens đưa các xét nghiệm của bà vào cửa hàng.
+
+25
+00:01:41,166 --> 00:01:43,431
+Công ty giữ bí mật gần như mọi thứ.
+
+26
+00:01:43,471 --> 00:01:46,420
+Ngay cả nhiều nhân viên của chính công ty cũng không thấy toàn cảnh.
+
+27
+00:01:47,120 --> 00:01:52,277
+Đến năm 2014, bà lên bìa tạp chí, được gọi là nữ tỷ phú tự thân trẻ nhất.
+
+28
+00:01:53,177 --> 00:01:54,275
+Chỉ có một vấn đề.
+
+29
+00:01:54,875 --> 00:01:57,626
+Hồ sơ tòa án cho biết cỗ máy không làm được điều bà nói.
+
+30
+00:02:01,227 --> 00:02:03,366
+Cỗ máy có tên. Edison.
+
+31
+00:02:03,966 --> 00:02:07,651
+Theranos làm khoảng 300 xét nghiệm cho mẫu máu nhỏ.
+
+32
+00:02:08,251 --> 00:02:12,144
+Theo tòa phúc thẩm, chỉ 12 trong số đó từng chạy trên Edison.
+
+33
+00:02:12,844 --> 00:02:15,576
+Phần còn lại chạy trên máy của các công ty khác.
+
+34
+00:02:15,616 --> 00:02:17,279
+Một số máy bị âm thầm sửa đổi.
+
+35
+00:02:18,079 --> 00:02:21,106
+Vậy chuyện gì xảy ra khi khách quan trọng đến xem nó hoạt động?
+
+36
+00:02:21,805 --> 00:02:25,227
+Tòa nói Edison sẽ chạy một thứ gọi là giao thức rỗng.
+
+37
+00:02:25,727 --> 00:02:27,887
+Trông nó có vẻ bận. Nó không xét nghiệm gì cả.
+
+38
+00:02:28,587 --> 00:02:30,643
+Còn mẫu của vị khách thì bị mang đi
+
+39
+00:02:30,683 --> 00:02:32,989
+và chạy bí mật trên máy của người khác.
+
+40
+00:02:33,990 --> 00:02:35,260
+Rồi đến các báo cáo.
+
+41
+00:02:35,960 --> 00:02:40,595
+Các nhà đầu tư được xem những nghiên cứu mang logo của các hãng dược lớn. Pfizer.
+
+42
+00:02:40,635 --> 00:02:42,516
+GlaxoSmithKline. Schering-Plough.
+
+43
+00:02:43,216 --> 00:02:46,365
+Các công ty đó nói họ chưa bao giờ thẩm định công nghệ này.
+
+44
+00:02:46,405 --> 00:02:47,973
+Và chưa bao giờ đồng ý cho dùng logo.
+
+45
+00:02:48,673 --> 00:02:50,894
+Holmes thừa nhận chính bà đã thêm các logo.
+
+46
+00:02:51,695 --> 00:02:55,476
+Các nhà đầu tư cũng được nói rằng quân đội dùng các máy này ngoài thực địa.
+
+47
+00:02:56,076 --> 00:02:58,320
+Cựu bộ trưởng quốc phòng James Mattis
+
+48
+00:02:58,360 --> 00:03:01,972
+đã làm chứng rằng Edison chưa từng được dùng cho một quân nhân nào.
+
+49
+00:03:02,772 --> 00:03:05,527
+Và trong một cuộc gọi với nhà đầu tư vào tháng 12 năm 2013,
+
+50
+00:03:05,567 --> 00:03:08,787
+Holmes mô tả việc hợp tác với lực lượng đặc nhiệm.
+
+51
+00:03:09,488 --> 00:03:12,598
+Rồi Walgreens. Các nhà đầu tư nghe rằng quan hệ đối tác đang mở rộng.
+
+52
+00:03:13,098 --> 00:03:15,584
+Theo tòa, thực tế nó đang thu hẹp.
+
+53
+00:03:18,984 --> 00:03:19,980
+Giờ hãy lần theo dòng tiền.
+
+54
+00:03:20,679 --> 00:03:24,452
+Năm 2012 và 2013, Theranos hoàn toàn không có doanh thu.
+
+55
+00:03:25,053 --> 00:03:28,523
+Công ty lỗ 57 triệu đô la, rồi 92 triệu.
+
+56
+00:03:29,222 --> 00:03:34,600
+Cuối năm 2013, công ty còn 15 triệu đô la, và đốt tới 2 triệu mỗi tuần.
+
+57
+00:03:35,301 --> 00:03:37,490
+Đó là lúc khoản tiền lớn mới đổ vào.
+
+58
+00:03:38,190 --> 00:03:43,561
+Một nhà đầu tư được cho xem lợi nhuận dự kiến năm 2015 là 230 triệu đô la.
+
+59
+00:03:44,261 --> 00:03:47,974
+Người khác được nói về 200 triệu đô la doanh thu từ Bộ Quốc phòng.
+
+60
+00:03:48,774 --> 00:03:52,376
+Theranos thực sự đã khai gì với cơ quan thuế cho năm 2015?
+
+61
+00:03:53,276 --> 00:03:55,741
+Thu nhập khoảng 1,9 triệu đô la.
+
+62
+00:03:56,741 --> 00:04:00,012
+Tòa phúc thẩm gọi lời hứa đó chẳng hơn gì một ảo ảnh.
+
+63
+00:04:00,812 --> 00:04:02,921
+Hãy đặt hai con số cạnh nhau.
+
+64
+00:04:02,961 --> 00:04:05,134
+Lợi nhuận được hứa: 230 triệu đô la.
+
+65
+00:04:05,174 --> 00:04:07,388
+Thu nhập thật: dưới 2 triệu đô la.
+
+66
+00:04:08,188 --> 00:04:10,245
+Vụ án xoay quanh khoảng chênh lệch đó.
+
+67
+00:04:10,285 --> 00:04:13,780
+Không phải một canh bạc tồi vào công nghệ mới. Mà là những gì nhà đầu tư được nói.
+
+68
+00:04:14,580 --> 00:04:16,915
+Đến giờ: một cỗ máy chạy 12 xét nghiệm,
+
+69
+00:04:16,955 --> 00:04:20,188
+những buổi trình diễn không xét nghiệm gì, và tiền đang cạn.
+
+70
+00:04:20,888 --> 00:04:23,871
+Câu hỏi tiếp theo là câu hỏi mà mọi vụ lừa đảo đều xoay quanh.
+
+71
+00:04:23,911 --> 00:04:25,779
+Ai biết, và họ đã được nói những gì?
+
+72
+00:04:29,379 --> 00:04:33,264
+Năm 2015, một phóng viên của Wall Street Journal bắt đầu đặt câu hỏi.
+
+73
+00:04:33,864 --> 00:04:37,522
+Một trong các nguồn tin là một nhân viên trẻ của Theranos, Tyler Shultz.
+
+74
+00:04:38,023 --> 00:04:42,416
+Ông nội anh, cựu Ngoại trưởng George Shultz, ngồi trong hội đồng của bà.
+
+75
+00:04:43,016 --> 00:04:45,802
+Tyler nói với ông nội rằng các xét nghiệm không hoạt động.
+
+76
+00:04:45,842 --> 00:04:47,687
+Ông nội anh vẫn đứng về phía Holmes.
+
+77
+00:04:48,487 --> 00:04:51,176
+Trong vòng ba năm, công ty biến mất.
+
+78
+00:04:51,977 --> 00:04:57,173
+Tháng 3 năm 2018, SEC cáo buộc Holmes về điều họ gọi là một vụ lừa đảo quy mô lớn.
+
+79
+00:04:57,673 --> 00:05:01,973
+SEC nói hơn 700 triệu đô la đã được huy động nhờ những tuyên bố phóng đại.
+
+80
+00:05:02,473 --> 00:05:05,052
+Bà dàn xếp mà không thừa nhận hay phủ nhận.
+
+81
+00:05:05,092 --> 00:05:08,663
+Khoản phạt 500.000 đô la, và bà từ bỏ quyền kiểm soát công ty.
+
+82
+00:05:09,463 --> 00:05:12,084
+Ba tháng sau, các công tố viên liên bang truy tố bà,
+
+83
+00:05:12,124 --> 00:05:14,576
+cùng cộng sự kinh doanh cũ của bà, Sunny Balwani.
+
+84
+00:05:15,376 --> 00:05:21,086
+Tháng 1 năm 2022. Bồi thẩm đoàn kết luận Holmes phạm bốn tội lừa đảo nhà đầu tư.
+
+85
+00:05:21,687 --> 00:05:24,063
+Với các cáo buộc liên quan đến bệnh nhân, bà được tuyên trắng án.
+
+86
+00:05:24,862 --> 00:05:30,434
+Bản án: mười một năm ba tháng. Và 452 triệu đô la phải hoàn trả.
+
+87
+00:05:31,034 --> 00:05:33,151
+Phần lớn số đó dành cho 12 nhà đầu tư.
+
+88
+00:05:33,191 --> 00:05:36,237
+Khoảng 54 triệu đô la dành cho Walgreens và Safeway.
+
+89
+00:05:36,937 --> 00:05:39,068
+Balwani nhận gần 13 năm.
+
+90
+00:05:39,768 --> 00:05:40,931
+Đơn kháng cáo của bà thất bại.
+
+91
+00:05:40,971 --> 00:05:46,914
+Năm 2025, tòa phúc thẩm gọi các tuyên bố của công ty là nửa sự thật và dối trá trắng trợn.
+
+92
+00:05:47,613 --> 00:05:50,878
+Balwani hiện đã đề nghị Tòa án Tối cao thụ lý vụ của ông.
+
+93
+00:05:50,918 --> 00:05:53,006
+Holmes không có trong đơn đó.
+
+94
+00:05:56,406 --> 00:05:58,563
+Vậy tại sao mọi người lại bàn tán về bà?
+
+95
+00:05:59,363 --> 00:06:03,495
+Mùa thu này, một phim tài liệu ra rạp. You Can See Everything.
+
+96
+00:06:04,096 --> 00:06:07,299
+Phim được quay tại nhà bà, trong những tuần trước khi bà vào tù.
+
+97
+00:06:07,799 --> 00:06:12,418
+34 ngày máy quay trong nhà. Chồng bà. Hai đứa con nhỏ của họ.
+
+98
+00:06:13,019 --> 00:06:15,948
+Phim ra mắt vào tháng 9, tại liên hoan Telluride,
+
+99
+00:06:15,988 --> 00:06:17,725
+và ra rạp vào tháng 10.
+
+100
+00:06:18,524 --> 00:06:20,112
+Trong phim, bà nói chưa bao giờ nói dối.
+
+101
+00:06:20,152 --> 00:06:22,199
+Rằng bà luôn nói điều mình tin.
+
+102
+00:06:23,000 --> 00:06:27,415
+Bộ phim cho thấy một người mẹ, một gia đình, và một người phụ nữ vẫn tin vào ý tưởng.
+
+103
+00:06:28,115 --> 00:06:31,963
+Điều nó không đặt trước mắt bạn là bằng chứng. 12 xét nghiệm đó.
+
+104
+00:06:32,003 --> 00:06:33,711
+Giao thức rỗng. Các logo.
+
+105
+00:06:34,511 --> 00:06:38,748
+Tyler Shultz, người tố giác, nói bà vẫn đang nói dối. Đó là quan điểm của anh.
+
+106
+00:06:39,347 --> 00:06:44,355
+Một số nhà phê bình nêu một ý hẹp hơn. Bộ phim là một bức chân dung. Không phải một phiên xử lại.
+
+107
+00:06:45,256 --> 00:06:48,537
+Phán quyết không phải là quan điểm. Nó đã được giữ nguyên khi phúc thẩm.
+
+108
+00:06:49,437 --> 00:06:50,996
+Và còn một cảnh nữa.
+
+109
+00:06:51,036 --> 00:06:54,519
+Chồng bà, Billy Evans, có công ty khởi nghiệp xét nghiệm máu riêng.
+
+110
+00:06:55,118 --> 00:06:57,651
+Trong phim, anh gọi nó là Theranos 2.0.
+
+111
+00:06:58,351 --> 00:07:00,932
+Công ty của anh nói Holmes không liên quan gì đến nó.
+
+112
+00:07:04,332 --> 00:07:05,602
+Tình hình hiện tại là thế này.
+
+113
+00:07:06,303 --> 00:07:09,339
+Tháng 3 năm nay, thẩm phán giảm án cho bà một năm,
+
+114
+00:07:09,379 --> 00:07:11,430
+theo một quy định dành cho người phạm tội lần đầu.
+
+115
+00:07:12,029 --> 00:07:15,080
+Ông viết rằng điều này không làm giảm mức độ nghiêm trọng của tội ác của bà.
+
+116
+00:07:15,780 --> 00:07:17,062
+Các công tố viên đã phản đối.
+
+117
+00:07:17,102 --> 00:07:20,381
+Họ nói bà chưa bao giờ nhận trách nhiệm về vụ lừa đảo.
+
+118
+00:07:21,182 --> 00:07:24,739
+Ngày ra tù dự kiến hiện là tháng 2 năm 2030.
+
+119
+00:07:25,339 --> 00:07:30,328
+Bà dự kiến chuyển tới một nhà chuyển tiếp ở Austin, Texas, vào tháng 8 năm 2027.
+
+120
+00:07:31,029 --> 00:07:33,766
+Bà cũng đã xin tổng thống giảm án.
+
+121
+00:07:34,266 --> 00:07:37,925
+Tính đến ngày làm video này, đơn đó vẫn đang chờ.
+
+122
+00:07:38,625 --> 00:07:41,403
+Bài đăng của bà trên mạng rất ngắn. Chuyện này chưa kết thúc.
+
+123
+00:07:42,203 --> 00:07:47,278
+Trong khi đó, tiền. Một thẩm phán buộc bồi hoàn 452 triệu đô la.
+
+124
+00:07:47,878 --> 00:07:51,116
+Các công tố viên nói với tòa rằng bà mới trả lại rất ít.
+
+125
+00:07:54,516 --> 00:07:56,151
+Một giọt máu là thứ nhỏ bé.
+
+126
+00:07:56,191 --> 00:07:57,713
+Nhưng nó mang theo rất nhiều niềm tin.
+
+127
+00:07:58,613 --> 00:08:03,347
+Bệnh nhân tin vào kết quả. Nhà đầu tư tin vào con số. Bồi thẩm đoàn xem xét cả hai.
+
+128
+00:08:04,347 --> 00:08:07,131
+Bạn có thể xem bộ phim. Bạn cũng có thể đọc hồ sơ.
+
+129
+00:08:08,031 --> 00:08:10,391
+Không điều gì ở đây là lời khuyên y tế hay tài chính.
+
+130
+00:08:10,431 --> 00:08:12,122
+Nguồn có trong phần mô tả.
+
+131
+00:08:13,122 --> 00:08:15,535
+Tôi là Thomas Archer. Đây là Siphon Files.

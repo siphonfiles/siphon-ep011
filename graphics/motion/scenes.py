@@ -166,11 +166,11 @@ presenter.lists = {}
 presenter.cache = {}
 
 
-def countdown(ctx, t, d, label, sub=None):
+def countdown(ctx, t, d, label, sub=None, kicker="T-MINUS"):
     """T-MINUS card: big mono type with a flicker, like a case-file clock."""
     a = fade_io(t, d, 0.15, 0.25)
     flick = 1.0 if t > 0.35 else (0.35 if int(t * 30) % 3 == 0 else 1.0)
-    text(ctx, "T-MINUS", W / 2, 430, AMBER, a * flick, align="center", face=MONO, size=44,
+    text(ctx, kicker, W / 2, 430, AMBER, a * flick, align="center", face=MONO, size=44,
          bold=False, tracking=14)
     text(ctx, label, W / 2, 600, INK, a * flick, align="center", face=MONO, size=150, bold=True)
     if sub:

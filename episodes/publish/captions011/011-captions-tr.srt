@@ -1,0 +1,523 @@
+1
+00:00:01,200 --> 00:00:03,956
+Bir damla kan. Parmağının ucundan.
+
+2
+00:00:04,656 --> 00:00:07,879
+Vaat buydu. Tek bir damladan yüzlerce test.
+
+3
+00:00:08,479 --> 00:00:11,303
+Bu, yaklaşık 9 milyar dolar değer biçilen bir şirket kurdu.
+
+4
+00:00:12,103 --> 00:00:15,121
+Yeni bir belgeselde kurucusu hiç yalan söylemediğini söylüyor.
+
+5
+00:00:15,721 --> 00:00:17,183
+Bir jüri başka bir şey duydu.
+
+6
+00:00:18,083 --> 00:00:23,119
+Yaklaşık 300 testten, dava kanıtlarına göre yalnızca 12'si onun makinesinde çalıştırıldı.
+
+7
+00:00:23,819 --> 00:00:25,745
+Belgeselin size göstermediği şey bu.
+
+8
+00:00:31,595 --> 00:00:34,714
+Ben Thomas Archer. Bu, film değil, mahkeme kaydı.
+
+9
+00:00:35,214 --> 00:00:38,166
+Elizabeth Holmes mahkûm edildi ve itirazı reddedildi.
+
+10
+00:00:38,966 --> 00:00:43,062
+Buradaki her şey 13 Aralık 2026 itibarıyla geçerli.
+
+11
+00:00:43,762 --> 00:00:48,782
+Önümüzdeki birkaç dakikada: makine, gösteriler, para ve onun şimdi söyledikleri.
+
+12
+00:00:52,382 --> 00:00:57,991
+2003. Elizabeth Holmes 19 yaşında, Stanford'da öğrenci ve bir şirket kuruyor.
+
+13
+00:00:58,590 --> 00:01:01,917
+Kısa süre sonra şirketi yönetmek için okulu bırakıyor. Adını Theranos koyuyor.
+
+14
+00:01:02,617 --> 00:01:07,075
+Fikir basit ve devasa. Kola iğne yok. Tüp yok.
+
+15
+00:01:07,675 --> 00:01:10,325
+Parmaktan birkaç damla, küçük bir makineye,
+
+16
+00:01:10,365 --> 00:01:12,663
+ve sonuçlar hızlı ve ucuz geliyor.
+
+17
+00:01:13,462 --> 00:01:17,039
+Bunun neden sihir gibi geldiğini anlamak için normal bir kan testini düşünün.
+
+18
+00:01:17,540 --> 00:01:21,335
+Bir hemşire damar bulur ve birkaç tüp doldurur. Birkaç mililitre kan.
+
+19
+00:01:21,935 --> 00:01:24,544
+Parmağa iğne batırmak bunun küçücük bir kısmını verir.
+
+20
+00:01:24,584 --> 00:01:27,178
+Ölçülecek daha az molekül ve daha zayıf bir sinyal.
+
+21
+00:01:27,878 --> 00:01:31,443
+Bununla yüzlerce test yapmak tıbbı değiştirirdi. Eğer işe yarasaydı.
+
+22
+00:01:32,244 --> 00:01:35,335
+Yatırımcılar yaklaşık 945 milyon dolar koyuyor.
+
+23
+00:01:36,035 --> 00:01:38,344
+Eski bakanlar yönetim kuruluna giriyor.
+
+24
+00:01:38,384 --> 00:01:40,566
+Walgreens onun testlerini mağazalarına koyuyor.
+
+25
+00:01:41,166 --> 00:01:43,431
+Şirket neredeyse her şeyi gizli tutuyor.
+
+26
+00:01:43,471 --> 00:01:46,420
+Kendi çalışanlarının çoğu bile resmin tamamını görmüyor.
+
+27
+00:01:47,120 --> 00:01:52,277
+2014'te dergi kapaklarında, kendi servetini yapan en genç kadın milyarder olarak anılıyor.
+
+28
+00:01:53,177 --> 00:01:54,275
+Tek bir sorun vardı.
+
+29
+00:01:54,875 --> 00:01:57,626
+Mahkeme kaydına göre makine onun söylediğini yapamıyordu.
+
+30
+00:02:01,227 --> 00:02:03,366
+Makinenin bir adı vardı. Edison.
+
+31
+00:02:03,966 --> 00:02:07,651
+Theranos küçük kan örnekleri için yaklaşık 300 test üzerinde çalışıyordu.
+
+32
+00:02:08,251 --> 00:02:12,144
+İstinaf mahkemesine göre bunların yalnızca 12'si Edison'da çalıştırıldı.
+
+33
+00:02:12,844 --> 00:02:15,576
+Geri kalanı başka şirketlerin makinelerine gidiyordu.
+
+34
+00:02:15,616 --> 00:02:17,279
+Bazıları sessizce değiştirilmişti.
+
+35
+00:02:18,079 --> 00:02:21,106
+Peki önemli ziyaretçiler onu çalışırken görmeye geldiğinde ne oluyordu?
+
+36
+00:02:21,805 --> 00:02:25,227
+Mahkemeye göre Edison sıfır protokol denen bir şey çalıştırıyordu.
+
+37
+00:02:25,727 --> 00:02:27,887
+Meşgul görünüyordu. Hiçbir şeyi test etmiyordu.
+
+38
+00:02:28,587 --> 00:02:30,643
+Ziyaretçinin örneği ise alınıp götürülüyor
+
+39
+00:02:30,683 --> 00:02:32,989
+ve gizlice başka birinin makinesinde test ediliyordu.
+
+40
+00:02:33,990 --> 00:02:35,260
+Sonra raporlar vardı.
+
+41
+00:02:35,960 --> 00:02:40,595
+Yatırımcılara büyük ilaç şirketlerinin logolarını taşıyan çalışmalar gösterildi. Pfizer.
+
+42
+00:02:40,635 --> 00:02:42,516
+GlaxoSmithKline. Schering-Plough.
+
+43
+00:02:43,216 --> 00:02:46,365
+O şirketler teknolojiyi hiç onaylamadıklarını söyledi.
+
+44
+00:02:46,405 --> 00:02:47,973
+Ve logolara da hiç izin vermediklerini.
+
+45
+00:02:48,673 --> 00:02:50,894
+Holmes logoları kendisinin eklediğini kabul etti.
+
+46
+00:02:51,695 --> 00:02:55,476
+Yatırımcılara makinelerin ordu tarafından sahada kullanıldığı da söylendi.
+
+47
+00:02:56,076 --> 00:02:58,320
+Eski savunma bakanı James Mattis,
+
+48
+00:02:58,360 --> 00:03:01,972
+Edison'un tek bir askerde bile kullanılmadığını ifade etti.
+
+49
+00:03:02,772 --> 00:03:05,527
+Ve Aralık 2013'te yatırımcılarla yapılan bir görüşmede
+
+50
+00:03:05,567 --> 00:03:08,787
+Holmes özel harekât kuvvetleriyle çalışmalardan söz etti.
+
+51
+00:03:09,488 --> 00:03:12,598
+Sonra Walgreens. Yatırımcılar ortaklığın büyüdüğünü duydu.
+
+52
+00:03:13,098 --> 00:03:15,584
+Mahkemeye göre aslında küçülüyordu.
+
+53
+00:03:18,984 --> 00:03:19,980
+Şimdi paranın izini sürelim.
+
+54
+00:03:20,679 --> 00:03:24,452
+2012 ve 2013'te Theranos'un hiç geliri yoktu.
+
+55
+00:03:25,053 --> 00:03:28,523
+57 milyon dolar, ardından 92 milyon kaybetti.
+
+56
+00:03:29,222 --> 00:03:34,600
+2013'ün sonunda elinde 15 milyon dolar kalmıştı ve haftada 2 milyona kadar yakıyordu.
+
+57
+00:03:35,301 --> 00:03:37,490
+Büyük yeni para tam o zaman geldi.
+
+58
+00:03:38,190 --> 00:03:43,561
+Bir yatırımcıya 2015 için 230 milyon dolarlık öngörülen kâr gösterildi.
+
+59
+00:03:44,261 --> 00:03:47,974
+Bir diğerine Savunma Bakanlığı'ndan 200 milyon dolar gelir anlatıldı.
+
+60
+00:03:48,774 --> 00:03:52,376
+Theranos 2015 için vergi dairesine gerçekte ne bildirdi?
+
+61
+00:03:53,276 --> 00:03:55,741
+Yaklaşık 1,9 milyon dolar gelir.
+
+62
+00:03:56,741 --> 00:04:00,012
+İstinaf mahkemesi bu vaadi bir seraptan ibaret olarak nitelendirdi.
+
+63
+00:04:00,812 --> 00:04:02,921
+İki rakamı yan yana koyun.
+
+64
+00:04:02,961 --> 00:04:05,134
+Vaat edilen 230 milyon dolar kâr.
+
+65
+00:04:05,174 --> 00:04:07,388
+2 milyon doların altında gerçek gelir.
+
+66
+00:04:08,188 --> 00:04:10,245
+Dava bu farkla ilgiliydi.
+
+67
+00:04:10,285 --> 00:04:13,780
+Yeni bir teknolojiye yapılmış kötü bir bahis değil. Yatırımcılara söylenenler.
+
+68
+00:04:14,580 --> 00:04:16,915
+Şimdiye kadar: 12 test çalıştıran bir makine,
+
+69
+00:04:16,955 --> 00:04:20,188
+hiçbir şeyi test etmeyen gösteriler ve tükenen para.
+
+70
+00:04:20,888 --> 00:04:23,871
+Sıradaki soru, her dolandırıcılık davasının döndüğü soru.
+
+71
+00:04:23,911 --> 00:04:25,779
+Kim biliyordu ve onlara ne söylendi?
+
+72
+00:04:29,379 --> 00:04:33,264
+2015'te Wall Street Journal'dan bir muhabir soru sormaya başlıyor.
+
+73
+00:04:33,864 --> 00:04:37,522
+Kaynaklardan biri genç bir Theranos çalışanı, Tyler Shultz.
+
+74
+00:04:38,023 --> 00:04:42,416
+Dedesi, eski Dışişleri Bakanı George Shultz, onun yönetim kurulundaydı.
+
+75
+00:04:43,016 --> 00:04:45,802
+Tyler dedesine testlerin çalışmadığını söyledi.
+
+76
+00:04:45,842 --> 00:04:47,687
+Dedesi Holmes'un yanında durdu.
+
+77
+00:04:48,487 --> 00:04:51,176
+Üç yıl içinde şirket yok oluyor.
+
+78
+00:04:51,977 --> 00:04:57,173
+Mart 2018'de SEC, Holmes'u büyük çaplı dolandırıcılık dediği şeyle suçluyor.
+
+79
+00:04:57,673 --> 00:05:01,973
+700 milyon dolardan fazlasının abartılı iddialarla toplandığını söylüyor.
+
+80
+00:05:02,473 --> 00:05:05,052
+Holmes kabul etmeden ya da reddetmeden uzlaşıyor.
+
+81
+00:05:05,092 --> 00:05:08,663
+500.000 dolar ceza ve şirketin kontrolünü bırakıyor.
+
+82
+00:05:09,463 --> 00:05:12,084
+Üç ay sonra federal savcılar onu iddianameyle suçluyor,
+
+83
+00:05:12,124 --> 00:05:14,576
+eski iş ortağı Sunny Balwani ile birlikte.
+
+84
+00:05:15,376 --> 00:05:21,086
+Ocak 2022. Jüri Holmes'u yatırımcıları dolandırmaktan dört suçlamada suçlu buluyor.
+
+85
+00:05:21,687 --> 00:05:24,063
+Hastalarla ilgili suçlamalardan beraat ediyor.
+
+86
+00:05:24,862 --> 00:05:30,434
+Ceza: on bir yıl üç ay. Ve geri ödenecek 452 milyon dolar.
+
+87
+00:05:31,034 --> 00:05:33,151
+Bunun çoğu 12 yatırımcıya gidiyor.
+
+88
+00:05:33,191 --> 00:05:36,237
+Yaklaşık 54 milyon dolar Walgreens ve Safeway'e gidiyor.
+
+89
+00:05:36,937 --> 00:05:39,068
+Balwani neredeyse 13 yıl alıyor.
+
+90
+00:05:39,768 --> 00:05:40,931
+Holmes'un itirazı reddediliyor.
+
+91
+00:05:40,971 --> 00:05:46,914
+2025'te istinaf mahkemesi şirketin iddialarını yarım gerçekler ve açık yalanlar olarak niteliyor.
+
+92
+00:05:47,613 --> 00:05:50,878
+Balwani şimdi Yüksek Mahkeme'den davasını ele almasını istedi.
+
+93
+00:05:50,918 --> 00:05:53,006
+Holmes bu başvurunun parçası değil.
+
+94
+00:05:56,406 --> 00:05:58,563
+Peki neden herkes yine ondan bahsediyor?
+
+95
+00:05:59,363 --> 00:06:03,495
+Bu sonbahar sinemalarda bir belgesel çıktı. You Can See Everything.
+
+96
+00:06:04,096 --> 00:06:07,299
+Hapse girmeden önceki haftalarda, evinde çekildi.
+
+97
+00:06:07,799 --> 00:06:12,418
+Evin içinde 34 gün kamera. Kocası. İki küçük çocukları.
+
+98
+00:06:13,019 --> 00:06:15,948
+Eylülde Telluride festivalinde gösterime girdi,
+
+99
+00:06:15,988 --> 00:06:17,725
+ve ekimde sinemalara ulaştı.
+
+100
+00:06:18,524 --> 00:06:20,112
+Filmde hiç yalan söylemediğini söylüyor.
+
+101
+00:06:20,152 --> 00:06:22,199
+Her zaman inandığını söylediğini.
+
+102
+00:06:23,000 --> 00:06:27,415
+Film bir anneyi, bir aileyi ve hâlâ fikre inanan bir kadını gösteriyor.
+
+103
+00:06:28,115 --> 00:06:31,963
+Önünüze koymadığı şey ise kanıtlar. O 12 test.
+
+104
+00:06:32,003 --> 00:06:33,711
+Sıfır protokol. Logolar.
+
+105
+00:06:34,511 --> 00:06:38,748
+Muhbir Tyler Shultz, onun hâlâ yalan söylediğini söyledi. Bu onun görüşü.
+
+106
+00:06:39,347 --> 00:06:44,355
+Bazı eleştirmenler daha dar bir noktaya değiniyor. Film bir portre. Yeniden yargılama değil.
+
+107
+00:06:45,256 --> 00:06:48,537
+Karar bir görüş değil. İstinafta onandı.
+
+108
+00:06:49,437 --> 00:06:50,996
+Ve bir sahne daha var.
+
+109
+00:06:51,036 --> 00:06:54,519
+Kocası Billy Evans'ın kendi kan testi girişimi var.
+
+110
+00:06:55,118 --> 00:06:57,651
+Filmde ona Theranos 2.0 diyor.
+
+111
+00:06:58,351 --> 00:07:00,932
+Şirketi, Holmes'un bununla hiçbir ilgisi olmadığını söylüyor.
+
+112
+00:07:04,332 --> 00:07:05,602
+Durum şu.
+
+113
+00:07:06,303 --> 00:07:09,339
+Bu yılın mart ayında hâkim cezasını bir yıl indirdi,
+
+114
+00:07:09,379 --> 00:07:11,430
+ilk kez suç işleyenlere yönelik bir kural kapsamında.
+
+115
+00:07:12,029 --> 00:07:15,080
+Bunun suçlarının büyüklüğünü azaltmadığını yazdı.
+
+116
+00:07:15,780 --> 00:07:17,062
+Savcılar itiraz etmişti.
+
+117
+00:07:17,102 --> 00:07:20,381
+Dolandırıcılığın sorumluluğunu hiç üstlenmediğini söylediler.
+
+118
+00:07:21,182 --> 00:07:24,739
+Öngörülen tahliye tarihi artık Şubat 2030.
+
+119
+00:07:25,339 --> 00:07:30,328
+Ağustos 2027'de Austin, Teksas'taki bir ara eve geçmesi bekleniyor.
+
+120
+00:07:31,029 --> 00:07:33,766
+Ayrıca başkandan cezasının hafifletilmesini istedi.
+
+121
+00:07:34,266 --> 00:07:37,925
+Bu videonun yapıldığı tarih itibarıyla talep hâlâ beklemede.
+
+122
+00:07:38,625 --> 00:07:41,403
+İnternetteki paylaşımı kısaydı. Bu bitmedi.
+
+123
+00:07:42,203 --> 00:07:47,278
+Bu arada para. Bir hâkim 452 milyon dolar tazminata hükmetti.
+
+124
+00:07:47,878 --> 00:07:51,116
+Savcılar mahkemeye bunun çok azını geri ödediğini söyledi.
+
+125
+00:07:54,516 --> 00:07:56,151
+Bir damla kan küçük bir şeydir.
+
+126
+00:07:56,191 --> 00:07:57,713
+Ama çok fazla güven taşır.
+
+127
+00:07:58,613 --> 00:08:03,347
+Hastalar sonuca güvendi. Yatırımcılar rakamlara. Bir jüri ikisine de baktı.
+
+128
+00:08:04,347 --> 00:08:07,131
+Filmi izleyebilirsiniz. Kaydı da okuyabilirsiniz.
+
+129
+00:08:08,031 --> 00:08:10,391
+Bunların hiçbiri tıbbi ya da finansal tavsiye değildir.
+
+130
+00:08:10,431 --> 00:08:12,122
+Kaynaklar açıklamada.
+
+131
+00:08:13,122 --> 00:08:15,535
+Ben Thomas Archer. Burası Siphon Files.
