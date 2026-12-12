@@ -1,0 +1,23 @@
+[
+  {
+    "outfit": "slate_oxford_vneck",
+    "prompt_sentence": "He wears only a plain dark slate-grey V-neck sweater over a plain light blue oxford shirt whose collar shows at the neck, completely unadorned smooth knit.",
+    "seed": 596067,
+    "seconds": 6.2,
+    "file": "presenter/outfits/ep011/portrait_slate_oxford_vneck_896x1152.png"
+  },
+  {
+    "outfit": "navy_blazer_white",
+    "prompt_sentence": "He wears only a plain dark navy wool blazer over a plain white shirt with the collar open, completely unadorned fabric.",
+    "seed": 596067,
+    "seconds": 6.1,
+    "file": "presenter/outfits/ep011/portrait_navy_blazer_white_896x1152.png"
+  },
+  {
+    "outfit": "steel_blue_shirt",
+    "prompt_sentence": "He wears only a plain dark steel-blue cotton shirt with the collar open and the sleeves down, completely unadorned smooth fabric.",
+    "seed": 596067,
+    "seconds": 6.1,
+    "file": "presenter/outfits/ep011/portrait_steel_blue_shirt_896x1152.png"
+  }
+]
