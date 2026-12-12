@@ -1,0 +1,62 @@
+{
+ "a1_campus_arches": [
+  914,
+  254,
+  160,
+  "flicker"
+ ],
+ "d1_newsroom_night": [
+  254,
+  491,
+  200,
+  "flicker"
+ ],
+ "b13_military_tent": [
+  1171,
+  450,
+  160,
+  "flicker"
+ ],
+ "f2_prison_camp": [
+  778,
+  484,
+  220,
+  "slow"
+ ],
+ "b1_edison_open": [
+  961,
+  484,
+  90,
+  "slow"
+ ],
+ "a6b_locked_corridor": [
+  305,
+  704,
+  100,
+  "slow"
+ ],
+ "d3_empty_lab": [
+  1134,
+  88,
+  200,
+  "slow"
+ ],
+ "t4_cinema_screen": [
+  1000,
+  440,
+  500,
+  "slow"
+ ],
+ "b6_demo_room": [
+  762,
+  525,
+  220,
+  "flicker"
+ ],
+ "k1_drop_on_glass": [
+  1029,
+  738,
+  260,
+  "slow"
+ ]
+}
