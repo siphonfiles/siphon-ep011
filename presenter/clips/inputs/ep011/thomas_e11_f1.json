@@ -1,0 +1,12 @@
+{
+ "name": "thomas_e11_f1_720p",
+ "image": "presenter/reference/thomas_ref_ep011_1920x1080.png",
+ "audio": "presenter/clips/inputs/ep011/thomas_e11_f1.wav",
+ "line": "Here is where it stands.",
+ "prompt": "A British man in his early forties with short dark brown hair and light stubble, wearing a plain dark slate-grey V-neck sweater over a light blue oxford shirt, sits at a wooden desk in a dim investigation office and speaks calmly and clearly to the camera. His hands rest still and relaxed on the manila folder on the desk. Subtle natural head movements, steady eye contact, occasional natural blinks. Static locked-off camera, soft frontal light, realistic skin texture.",
+ "resolution": "720p",
+ "seed": 42,
+ "vocal_mode": "Clean speech (fast)",
+ "acceleration": "DBCache faster",
+ "note": "ep. 011, slate V-neck + light blue oxford; 720p only (rule 18d)"
+}

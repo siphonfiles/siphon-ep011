@@ -1,0 +1,76 @@
+{
+ "clips": [
+  {
+   "name": "thomas_e11_i1_720p",
+   "first": "i1",
+   "last": "i1",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e11_i2_720p",
+   "first": "i2",
+   "last": "i2",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e11_a9_720p",
+   "first": "a9",
+   "last": "a9",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e11_b9_720p",
+   "first": "b9",
+   "last": "b9",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e11_c1_720p",
+   "first": "c1",
+   "last": "c1",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e11_e1_720p",
+   "first": "e1",
+   "last": "e1",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e11_e8_720p",
+   "first": "e8",
+   "last": "e8",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e11_f1_720p",
+   "first": "f1",
+   "last": "f1",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e11_k5_720p",
+   "first": "k5",
+   "last": "k5",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  }
+ ]
+}
