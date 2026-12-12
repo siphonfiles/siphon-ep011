@@ -1,0 +1,185 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep cold blue-teal and near-black shadows, sterile clinical white light, a single crimson red accent used only on the main subject, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, tense restrained mood, fine film grain. No text, no letters, no numbers, no logos, no labels, no brand marks, no flags, no faces.",
+ "images": [
+  {
+   "id": "t1_fingertip_drop",
+   "seed": 11000,
+   "prompt": "Extreme close-up of a single fingertip seen from the side with one perfect bead of dark red blood on it, black background, cold rim light."
+  },
+  {
+   "id": "t2_drop_falling",
+   "seed": 11001,
+   "prompt": "A single drop of red blood falling in mid-air towards a tiny clear glass sample tube below, dark sterile background."
+  },
+  {
+   "id": "t3_tower_glass",
+   "seed": 11002,
+   "prompt": "A tall modern glass office tower at night seen from below, cold blue windows, one floor glowing warm red near the top, empty plaza."
+  },
+  {
+   "id": "t4_cinema_screen",
+   "seed": 11003,
+   "prompt": "An empty dark cinema auditorium seen from the back rows, the screen glowing pale white and blank, rows of red velvet seats."
+  },
+  {
+   "id": "t5_jury_box_empty",
+   "seed": 11004,
+   "prompt": "An empty wooden jury box in a dim federal courtroom, twelve chairs, a single cold shaft of light across them."
+  },
+  {
+   "id": "t6_twelve_vials",
+   "seed": 11005,
+   "prompt": "A long laboratory rack holding hundreds of small empty sample tubes, only a short cluster of them filled with red, cold blue light."
+  },
+  {
+   "id": "a1_campus_arches",
+   "seed": 11006,
+   "prompt": "Sandstone university arches and a long colonnade at dusk, empty walkway, warm lamps, a lone figure walking away seen from behind."
+  },
+  {
+   "id": "a2_startup_garage",
+   "seed": 11007,
+   "prompt": "A small bare office room at night with one desk, an open laptop glowing, a whiteboard covered in blurred lines, a figure seen from behind."
+  },
+  {
+   "id": "a3_needle_vials",
+   "seed": 11008,
+   "prompt": "A classic blood draw tray seen from above: a tourniquet, a needle in its cap and several large glass vials, cold clinical light."
+  },
+  {
+   "id": "a4_small_machine",
+   "seed": 11009,
+   "prompt": "A sleek minimalist white benchtop machine about the size of a printer on an empty laboratory bench, cold light, a red indicator light glowing."
+  },
+  {
+   "id": "a4c_vein_tubes",
+   "seed": 11010,
+   "prompt": "Several full blood collection tubes standing in a rack beside an arm rest on a clinic chair, empty room, soft clinical light."
+  },
+  {
+   "id": "a4d_capillary",
+   "seed": 11011,
+   "prompt": "Macro shot of a tiny glass capillary tube holding a thin line of red blood beside a pin-sized lancet, dark background."
+  },
+  {
+   "id": "a5_money_stacks",
+   "seed": 11012,
+   "prompt": "Tall neat stacks of banknotes on a dark boardroom table, seen from a low angle, cold light, a long empty table behind."
+  },
+  {
+   "id": "a6_board_chairs",
+   "seed": 11013,
+   "prompt": "A long dark boardroom table with high-backed leather chairs, all empty, framed portraits on the wall too dark to see, cold window light."
+  },
+  {
+   "id": "a6b_locked_corridor",
+   "seed": 11014,
+   "prompt": "A long sterile white corridor with closed frosted glass doors and keycard readers glowing red, no people."
+  },
+  {
+   "id": "a7_magazine_stack",
+   "seed": 11015,
+   "prompt": "A stack of glossy magazines on a dark coffee table, the top cover glowing bright but completely blank, soft spotlight."
+  },
+  {
+   "id": "b1_edison_open",
+   "seed": 11016,
+   "prompt": "The sleek white benchtop testing machine with its front panel open, the inside nearly empty and dark, one red light, dramatic cold light."
+  },
+  {
+   "id": "b4_big_analyzer",
+   "seed": 11017,
+   "prompt": "A large industrial laboratory analyser machine with its side panel removed and loose cables hanging out, dim lab at night."
+  },
+  {
+   "id": "b6_demo_room",
+   "seed": 11018,
+   "prompt": "A clean glass-walled demonstration room with the small white machine on a pedestal under a spotlight, empty chairs facing it."
+  },
+  {
+   "id": "b8_sample_carried",
+   "seed": 11019,
+   "prompt": "A gloved hand carrying a small capped red sample tube down a dark back corridor away from a lit glass room, seen from behind."
+  },
+  {
+   "id": "b10_report_stamp",
+   "seed": 11020,
+   "prompt": "A thick bound scientific report on a desk with a heavy rubber stamp hovering above the cover, cold light, deep shadows."
+  },
+  {
+   "id": "b13_military_tent",
+   "seed": 11021,
+   "prompt": "A dark military field tent interior with an empty folding table and one camp lantern, sand outside, nothing on the table."
+  },
+  {
+   "id": "b16_pharmacy_shelves",
+   "seed": 11022,
+   "prompt": "Empty pharmacy store aisles at night, shelves half stocked, a glowing white kiosk at the end of the aisle, no people."
+  },
+  {
+   "id": "c2_empty_cashbox",
+   "seed": 11023,
+   "prompt": "An open grey metal cash box on a desk, completely empty, a single coin in the corner, cold light."
+  },
+  {
+   "id": "c4_hourglass_money",
+   "seed": 11024,
+   "prompt": "An hourglass on a dark desk with tiny banknotes falling through it instead of sand, most already at the bottom."
+  },
+  {
+   "id": "c10_mirage",
+   "seed": 11025,
+   "prompt": "A shimmering mirage of a gleaming white laboratory building floating over an empty desert road at dusk, heat haze."
+  },
+  {
+   "id": "d1_newsroom_night",
+   "seed": 11026,
+   "prompt": "A dark newsroom at night, rows of empty desks, one desk lamp on beside a telephone and a notebook, figure seen from behind."
+  },
+  {
+   "id": "d2_young_whistleblower",
+   "seed": 11027,
+   "prompt": "A young man seen from behind sitting alone on a bench outside a modern office building at night, his phone in his hands."
+  },
+  {
+   "id": "d3_empty_lab",
+   "seed": 11028,
+   "prompt": "A large abandoned laboratory, benches cleared, chairs stacked, plastic sheets over machines, cold grey light."
+  },
+  {
+   "id": "d6_courthouse",
+   "seed": 11029,
+   "prompt": "A federal courthouse facade at dawn, wide stone steps, columns, cold blue light, empty street, no flags."
+  },
+  {
+   "id": "d8_gavel",
+   "seed": 11030,
+   "prompt": "A judge's wooden gavel resting on its block on a dark bench, a single red ribbon bookmark lying across an open legal book."
+  },
+  {
+   "id": "e3_home_cameras",
+   "seed": 11031,
+   "prompt": "A warm modern living room at night seen through a doorway, two small film cameras on tripods pointing into the room, no people."
+  },
+  {
+   "id": "e9_new_lab_bench",
+   "seed": 11032,
+   "prompt": "A brand new small laboratory bench with a single microscope and a stack of empty sample trays, still in plastic, cold light."
+  },
+  {
+   "id": "f2_prison_camp",
+   "seed": 11033,
+   "prompt": "A minimum security prison camp at dusk, low buildings, a chain-link fence without razor wire, sodium lights, empty yard."
+  },
+  {
+   "id": "f6_texas_road",
+   "seed": 11034,
+   "prompt": "A long straight empty road in Texas at dawn with a low building on the horizon, cold blue sky with a red line of sunrise."
+  },
+  {
+   "id": "k1_drop_on_glass",
+   "seed": 11035,
+   "prompt": "A single drop of red blood on a clean glass microscope slide, lit from below, everything else dark and out of focus."
+  }
+ ]
+}
