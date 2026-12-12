@@ -906,7 +906,7 @@ def statement_v(ctx, t, d, line, color=INK, v=0):
 def countdown_v(ctx, t, d, label, sub=None, v=0, kicker="T-MINUS"):
     """Three different T-minus cards."""
     if v == 0:
-        return S_countdown(ctx, t, d, label, sub)
+        return S_countdown(ctx, t, d, label, sub, kicker=kicker)
     a = fade_io(t, d, 0.15, 0.25)
     if v == 1:      # flip-clock tiles
         _mono(ctx, kicker, W / 2, 360, a, AMBER, 36, "center", 14)
