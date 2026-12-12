@@ -396,3 +396,22 @@ def whistle_line(ctx, t, d, source=None):
     ctx.set_dash([])
     _label(ctx, "THE TESTS DON'T WORK", 1260, 450, a * q, RED, 20, "center")
     _src(ctx, source, a)
+
+
+def two_doors(ctx, t, d, left=("WATCH", "THE FILM"), right=("READ", "THE RECORD"), source=None):
+    """Two tall doorways of light; the right one (the record) opens wider."""
+    a = fade_io(t, d)
+    for i, (verb, what) in enumerate((left, right)):
+        x = W / 2 - 380 if i == 0 else W / 2 + 380
+        q = ease_out(prog(t, 0.2 + i * 0.7, 0.8))
+        w = 260 + (120 * q if i else 0)
+        rgba(ctx, AMBER if i else GREY, a * (0.10 + 0.18 * q))
+        ctx.rectangle(x - w / 2, 220, w, 560)
+        ctx.fill()
+        rgba(ctx, AMBER if i else GREY, a * q)
+        ctx.set_line_width(4)
+        ctx.rectangle(x - w / 2, 220, w, 560)
+        ctx.stroke()
+        _label(ctx, verb, x, 860, a * q, GREY, 26, "center")
+        text(ctx, what, x, 940, INK if i else GREY, a * q, align="center", face=HEAD, size=60)
+    _src(ctx, source, a)

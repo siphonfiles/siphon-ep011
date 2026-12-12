@@ -1,0 +1,900 @@
+{
+ "total": 505.437,
+ "events": [
+  {
+   "kind": "level",
+   "t": 0.0,
+   "value": "teaser"
+  },
+  {
+   "kind": "music",
+   "t": 0.0,
+   "value": "full"
+  },
+  {
+   "kind": "voice",
+   "t": 1.2,
+   "id": "t1",
+   "dur": 2.756
+  },
+  {
+   "kind": "voice",
+   "t": 4.656,
+   "id": "t2",
+   "dur": 3.223
+  },
+  {
+   "kind": "voice",
+   "t": 8.479,
+   "id": "t3",
+   "dur": 2.824
+  },
+  {
+   "kind": "hit",
+   "t": 11.303
+  },
+  {
+   "kind": "voice",
+   "t": 12.103,
+   "id": "t4",
+   "dur": 3.018
+  },
+  {
+   "kind": "voice",
+   "t": 15.721,
+   "id": "t5",
+   "dur": 1.462
+  },
+  {
+   "kind": "hit",
+   "t": 17.183
+  },
+  {
+   "kind": "voice",
+   "t": 18.083,
+   "id": "t6",
+   "dur": 5.036
+  },
+  {
+   "kind": "voice",
+   "t": 23.819,
+   "id": "t7",
+   "dur": 1.926
+  },
+  {
+   "kind": "hit",
+   "t": 25.995
+  },
+  {
+   "kind": "music",
+   "t": 25.995,
+   "value": "fade"
+  },
+  {
+   "kind": "drop",
+   "t": 27.395
+  },
+  {
+   "kind": "card",
+   "t": 27.395
+  },
+  {
+   "kind": "voice",
+   "t": 31.595,
+   "id": "i1",
+   "dur": 3.119
+  },
+  {
+   "kind": "voice",
+   "t": 35.214,
+   "id": "i2",
+   "dur": 2.952
+  },
+  {
+   "kind": "hit",
+   "t": 38.166
+  },
+  {
+   "kind": "voice",
+   "t": 38.966,
+   "id": "i3",
+   "dur": 4.096
+  },
+  {
+   "kind": "voice",
+   "t": 43.762,
+   "id": "m1",
+   "dur": 5.02
+  },
+  {
+   "kind": "card",
+   "t": 49.982
+  },
+  {
+   "kind": "track",
+   "t": 52.382,
+   "value": "memory_piano"
+  },
+  {
+   "kind": "level",
+   "t": 52.382,
+   "value": "narration"
+  },
+  {
+   "kind": "music",
+   "t": 52.382,
+   "value": "pulse@3"
+  },
+  {
+   "kind": "voice",
+   "t": 52.382,
+   "id": "a1",
+   "dur": 5.609
+  },
+  {
+   "kind": "voice",
+   "t": 58.59,
+   "id": "a2",
+   "dur": 3.327
+  },
+  {
+   "kind": "voice",
+   "t": 62.617,
+   "id": "a3",
+   "dur": 4.458
+  },
+  {
+   "kind": "voice",
+   "t": 67.675,
+   "id": "a4",
+   "dur": 4.988
+  },
+  {
+   "kind": "voice",
+   "t": 73.462,
+   "id": "a4b",
+   "dur": 3.577
+  },
+  {
+   "kind": "voice",
+   "t": 77.54,
+   "id": "a4c",
+   "dur": 3.795
+  },
+  {
+   "kind": "voice",
+   "t": 81.935,
+   "id": "a4d",
+   "dur": 5.243
+  },
+  {
+   "kind": "voice",
+   "t": 87.878,
+   "id": "a4e",
+   "dur": 3.565
+  },
+  {
+   "kind": "voice",
+   "t": 92.244,
+   "id": "a5",
+   "dur": 3.091
+  },
+  {
+   "kind": "voice",
+   "t": 96.035,
+   "id": "a6",
+   "dur": 4.531
+  },
+  {
+   "kind": "voice",
+   "t": 101.166,
+   "id": "a6b",
+   "dur": 5.254
+  },
+  {
+   "kind": "voice",
+   "t": 107.12,
+   "id": "a7",
+   "dur": 5.157
+  },
+  {
+   "kind": "music",
+   "t": 109.477,
+   "value": "fade:4.0"
+  },
+  {
+   "kind": "voice",
+   "t": 113.177,
+   "id": "a8",
+   "dur": 3.207
+  },
+  {
+   "kind": "hit",
+   "t": 116.384
+  },
+  {
+   "kind": "voice",
+   "t": 116.984,
+   "id": "a9",
+   "dur": 2.751
+  },
+  {
+   "kind": "hit",
+   "t": 120.935
+  },
+  {
+   "kind": "card",
+   "t": 120.935
+  },
+  {
+   "kind": "track",
+   "t": 123.335,
+   "value": "heist"
+  },
+  {
+   "kind": "level",
+   "t": 123.335,
+   "value": "narration"
+  },
+  {
+   "kind": "music",
+   "t": 123.335,
+   "value": "pulse@3"
+  },
+  {
+   "kind": "voice",
+   "t": 123.335,
+   "id": "b1",
+   "dur": 2.139
+  },
+  {
+   "kind": "voice",
+   "t": 126.074,
+   "id": "b2",
+   "dur": 3.685
+  },
+  {
+   "kind": "voice",
+   "t": 130.36,
+   "id": "b3",
+   "dur": 3.893
+  },
+  {
+   "kind": "hit",
+   "t": 134.253
+  },
+  {
+   "kind": "voice",
+   "t": 134.953,
+   "id": "b4",
+   "dur": 4.435
+  },
+  {
+   "kind": "voice",
+   "t": 140.187,
+   "id": "b5",
+   "dur": 3.125
+  },
+  {
+   "kind": "voice",
+   "t": 144.012,
+   "id": "b6",
+   "dur": 3.422
+  },
+  {
+   "kind": "voice",
+   "t": 147.934,
+   "id": "b7",
+   "dur": 2.16
+  },
+  {
+   "kind": "hit",
+   "t": 150.094
+  },
+  {
+   "kind": "voice",
+   "t": 150.794,
+   "id": "b8",
+   "dur": 4.402
+  },
+  {
+   "kind": "music",
+   "t": 152.396,
+   "value": "fade:4.0"
+  },
+  {
+   "kind": "voice",
+   "t": 156.196,
+   "id": "b9",
+   "dur": 1.27
+  },
+  {
+   "kind": "music",
+   "t": 158.167,
+   "value": "drums@3"
+  },
+  {
+   "kind": "voice",
+   "t": 158.167,
+   "id": "b10",
+   "dur": 6.556
+  },
+  {
+   "kind": "voice",
+   "t": 165.423,
+   "id": "b11",
+   "dur": 4.757
+  },
+  {
+   "kind": "voice",
+   "t": 170.88,
+   "id": "b12",
+   "dur": 2.221
+  },
+  {
+   "kind": "hit",
+   "t": 173.101
+  },
+  {
+   "kind": "voice",
+   "t": 173.901,
+   "id": "b13",
+   "dur": 3.781
+  },
+  {
+   "kind": "voice",
+   "t": 178.283,
+   "id": "b14",
+   "dur": 5.896
+  },
+  {
+   "kind": "voice",
+   "t": 184.979,
+   "id": "b15",
+   "dur": 6.015
+  },
+  {
+   "kind": "voice",
+   "t": 191.694,
+   "id": "b16",
+   "dur": 3.11
+  },
+  {
+   "kind": "voice",
+   "t": 195.305,
+   "id": "b17",
+   "dur": 2.486
+  },
+  {
+   "kind": "music",
+   "t": 194.99,
+   "value": "fade:4.0"
+  },
+  {
+   "kind": "card",
+   "t": 198.99
+  },
+  {
+   "kind": "voice",
+   "t": 201.19,
+   "id": "c1",
+   "dur": 0.996
+  },
+  {
+   "kind": "track",
+   "t": 202.886,
+   "value": "vault_run"
+  },
+  {
+   "kind": "level",
+   "t": 202.886,
+   "value": "narration"
+  },
+  {
+   "kind": "music",
+   "t": 202.886,
+   "value": "drums@3"
+  },
+  {
+   "kind": "voice",
+   "t": 202.886,
+   "id": "c2",
+   "dur": 3.773
+  },
+  {
+   "kind": "voice",
+   "t": 207.259,
+   "id": "c3",
+   "dur": 3.47
+  },
+  {
+   "kind": "voice",
+   "t": 211.429,
+   "id": "c4",
+   "dur": 5.378
+  },
+  {
+   "kind": "voice",
+   "t": 217.507,
+   "id": "c5",
+   "dur": 2.189
+  },
+  {
+   "kind": "hit",
+   "t": 219.696
+  },
+  {
+   "kind": "voice",
+   "t": 220.396,
+   "id": "c6",
+   "dur": 5.371
+  },
+  {
+   "kind": "voice",
+   "t": 226.468,
+   "id": "c7",
+   "dur": 3.713
+  },
+  {
+   "kind": "voice",
+   "t": 230.981,
+   "id": "c8",
+   "dur": 3.602
+  },
+  {
+   "kind": "voice",
+   "t": 235.483,
+   "id": "c9",
+   "dur": 2.465
+  },
+  {
+   "kind": "hit",
+   "t": 237.948
+  },
+  {
+   "kind": "voice",
+   "t": 238.948,
+   "id": "c10",
+   "dur": 3.271
+  },
+  {
+   "kind": "voice",
+   "t": 243.018,
+   "id": "c11",
+   "dur": 6.576
+  },
+  {
+   "kind": "voice",
+   "t": 250.394,
+   "id": "c12",
+   "dur": 5.592
+  },
+  {
+   "kind": "voice",
+   "t": 256.787,
+   "id": "c13",
+   "dur": 5.608
+  },
+  {
+   "kind": "voice",
+   "t": 263.094,
+   "id": "c14",
+   "dur": 4.891
+  },
+  {
+   "kind": "music",
+   "t": 265.186,
+   "value": "fade:4.0"
+  },
+  {
+   "kind": "hit",
+   "t": 269.186
+  },
+  {
+   "kind": "card",
+   "t": 269.186
+  },
+  {
+   "kind": "track",
+   "t": 271.586,
+   "value": "heist"
+  },
+  {
+   "kind": "level",
+   "t": 271.586,
+   "value": "narration"
+  },
+  {
+   "kind": "music",
+   "t": 271.586,
+   "value": "pulse@3"
+  },
+  {
+   "kind": "voice",
+   "t": 271.586,
+   "id": "d1",
+   "dur": 3.885
+  },
+  {
+   "kind": "voice",
+   "t": 276.071,
+   "id": "d2",
+   "dur": 3.658
+  },
+  {
+   "kind": "voice",
+   "t": 280.23,
+   "id": "d2b",
+   "dur": 4.393
+  },
+  {
+   "kind": "voice",
+   "t": 285.223,
+   "id": "d2c",
+   "dur": 4.671
+  },
+  {
+   "kind": "voice",
+   "t": 290.694,
+   "id": "d3",
+   "dur": 2.689
+  },
+  {
+   "kind": "hit",
+   "t": 293.383
+  },
+  {
+   "kind": "voice",
+   "t": 294.183,
+   "id": "d4",
+   "dur": 5.196
+  },
+  {
+   "kind": "voice",
+   "t": 299.879,
+   "id": "d4b",
+   "dur": 4.3
+  },
+  {
+   "kind": "voice",
+   "t": 304.679,
+   "id": "d4c",
+   "dur": 6.19
+  },
+  {
+   "kind": "voice",
+   "t": 311.67,
+   "id": "d5",
+   "dur": 5.641
+  },
+  {
+   "kind": "voice",
+   "t": 318.111,
+   "id": "d6",
+   "dur": 5.71
+  },
+  {
+   "kind": "hit",
+   "t": 323.821
+  },
+  {
+   "kind": "voice",
+   "t": 324.421,
+   "id": "d7",
+   "dur": 2.412
+  },
+  {
+   "kind": "voice",
+   "t": 327.633,
+   "id": "d8",
+   "dur": 5.572
+  },
+  {
+   "kind": "voice",
+   "t": 333.805,
+   "id": "d8b",
+   "dur": 5.203
+  },
+  {
+   "kind": "voice",
+   "t": 339.708,
+   "id": "d9",
+   "dur": 2.131
+  },
+  {
+   "kind": "voice",
+   "t": 342.539,
+   "id": "d10",
+   "dur": 7.146
+  },
+  {
+   "kind": "voice",
+   "t": 350.384,
+   "id": "d10b",
+   "dur": 5.393
+  },
+  {
+   "kind": "music",
+   "t": 352.978,
+   "value": "fade:4.0"
+  },
+  {
+   "kind": "card",
+   "t": 356.978
+  },
+  {
+   "kind": "voice",
+   "t": 359.178,
+   "id": "e1",
+   "dur": 2.157
+  },
+  {
+   "kind": "track",
+   "t": 362.134,
+   "value": "memory_piano"
+  },
+  {
+   "kind": "level",
+   "t": 362.134,
+   "value": "narration"
+  },
+  {
+   "kind": "music",
+   "t": 362.134,
+   "value": "pulse@3"
+  },
+  {
+   "kind": "voice",
+   "t": 362.134,
+   "id": "e2",
+   "dur": 4.132
+  },
+  {
+   "kind": "voice",
+   "t": 366.867,
+   "id": "e3",
+   "dur": 3.203
+  },
+  {
+   "kind": "voice",
+   "t": 370.57,
+   "id": "e3b",
+   "dur": 4.619
+  },
+  {
+   "kind": "voice",
+   "t": 375.79,
+   "id": "e3c",
+   "dur": 4.706
+  },
+  {
+   "kind": "voice",
+   "t": 381.296,
+   "id": "e4",
+   "dur": 3.675
+  },
+  {
+   "kind": "hit",
+   "t": 384.971
+  },
+  {
+   "kind": "voice",
+   "t": 385.771,
+   "id": "e5",
+   "dur": 4.415
+  },
+  {
+   "kind": "voice",
+   "t": 390.886,
+   "id": "e6",
+   "dur": 5.596
+  },
+  {
+   "kind": "voice",
+   "t": 397.282,
+   "id": "e7",
+   "dur": 4.237
+  },
+  {
+   "kind": "music",
+   "t": 398.719,
+   "value": "fade:4.0"
+  },
+  {
+   "kind": "voice",
+   "t": 402.119,
+   "id": "e7b",
+   "dur": 4.939
+  },
+  {
+   "kind": "voice",
+   "t": 407.957,
+   "id": "e8",
+   "dur": 3.281
+  },
+  {
+   "kind": "music",
+   "t": 412.138,
+   "value": "clock@3"
+  },
+  {
+   "kind": "voice",
+   "t": 412.138,
+   "id": "e9",
+   "dur": 5.082
+  },
+  {
+   "kind": "voice",
+   "t": 417.82,
+   "id": "e10",
+   "dur": 2.533
+  },
+  {
+   "kind": "hit",
+   "t": 420.353
+  },
+  {
+   "kind": "voice",
+   "t": 421.053,
+   "id": "e11",
+   "dur": 2.581
+  },
+  {
+   "kind": "music",
+   "t": 420.834,
+   "value": "fade:4.0"
+  },
+  {
+   "kind": "card",
+   "t": 424.834
+  },
+  {
+   "kind": "voice",
+   "t": 427.034,
+   "id": "f1",
+   "dur": 1.27
+  },
+  {
+   "kind": "track",
+   "t": 429.004,
+   "value": "heist"
+  },
+  {
+   "kind": "level",
+   "t": 429.004,
+   "value": "narration"
+  },
+  {
+   "kind": "music",
+   "t": 429.004,
+   "value": "pulse@3"
+  },
+  {
+   "kind": "voice",
+   "t": 429.004,
+   "id": "f2",
+   "dur": 5.127
+  },
+  {
+   "kind": "voice",
+   "t": 434.731,
+   "id": "f3",
+   "dur": 3.051
+  },
+  {
+   "kind": "voice",
+   "t": 438.482,
+   "id": "f4",
+   "dur": 4.601
+  },
+  {
+   "kind": "voice",
+   "t": 443.883,
+   "id": "f5",
+   "dur": 3.557
+  },
+  {
+   "kind": "hit",
+   "t": 447.441
+  },
+  {
+   "kind": "voice",
+   "t": 448.041,
+   "id": "f6",
+   "dur": 4.989
+  },
+  {
+   "kind": "voice",
+   "t": 453.73,
+   "id": "f7",
+   "dur": 2.737
+  },
+  {
+   "kind": "voice",
+   "t": 456.968,
+   "id": "f8",
+   "dur": 3.659
+  },
+  {
+   "kind": "voice",
+   "t": 461.326,
+   "id": "f9",
+   "dur": 2.778
+  },
+  {
+   "kind": "hit",
+   "t": 464.104
+  },
+  {
+   "kind": "voice",
+   "t": 464.904,
+   "id": "f10",
+   "dur": 5.075
+  },
+  {
+   "kind": "voice",
+   "t": 470.579,
+   "id": "f11",
+   "dur": 3.238
+  },
+  {
+   "kind": "music",
+   "t": 471.017,
+   "value": "fade:4.0"
+  },
+  {
+   "kind": "card",
+   "t": 475.017
+  },
+  {
+   "kind": "track",
+   "t": 477.217,
+   "value": "memory_piano"
+  },
+  {
+   "kind": "level",
+   "t": 477.217,
+   "value": "key"
+  },
+  {
+   "kind": "music",
+   "t": 477.217,
+   "value": "full@3"
+  },
+  {
+   "kind": "voice",
+   "t": 477.217,
+   "id": "k1",
+   "dur": 3.197
+  },
+  {
+   "kind": "voice",
+   "t": 481.314,
+   "id": "k2",
+   "dur": 4.734
+  },
+  {
+   "kind": "voice",
+   "t": 487.048,
+   "id": "k3",
+   "dur": 2.784
+  },
+  {
+   "kind": "voice",
+   "t": 490.733,
+   "id": "k4",
+   "dur": 4.091
+  },
+  {
+   "kind": "music",
+   "t": 492.024,
+   "value": "fade:4.0"
+  },
+  {
+   "kind": "voice",
+   "t": 495.824,
+   "id": "k5",
+   "dur": 2.413
+  }
+ ]
+}
