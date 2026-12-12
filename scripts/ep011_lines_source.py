@@ -40,7 +40,7 @@ L = [
 ("b2", "Theranos worked on about three hundred tests for small blood samples."),
 ("b3", "According to the appeals court, only twelve of them were ever run on the Edison."),
 ("b4", "The rest went to machines made by other companies. Some of them quietly modified."),
-("b5", "So what happened when important visitors came to see it work?"),
+("b5", "So what happened when important visitors came to see it working?"),
 ("b6", "The court says the Edison would run something called a null protocol."),
 ("b7", "It looked busy. It tested nothing."),
 ("b8", "And the visitor's sample was taken away, and run in secret on someone else's machine."),
