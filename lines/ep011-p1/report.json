@@ -1,0 +1,172 @@
+[
+  {
+    "id": "t1",
+    "audio_s": 3.3,
+    "gen_s": 4.0
+  },
+  {
+    "id": "t2",
+    "audio_s": 3.7,
+    "gen_s": 4.1
+  },
+  {
+    "id": "t3",
+    "audio_s": 3.4,
+    "gen_s": 3.9
+  },
+  {
+    "id": "t4",
+    "audio_s": 3.6,
+    "gen_s": 3.9
+  },
+  {
+    "id": "t5",
+    "audio_s": 2.1,
+    "gen_s": 2.6
+  },
+  {
+    "id": "t6",
+    "audio_s": 5.8,
+    "gen_s": 6.0
+  },
+  {
+    "id": "t7",
+    "audio_s": 2.7,
+    "gen_s": 3.2
+  },
+  {
+    "id": "i1",
+    "audio_s": 3.6,
+    "gen_s": 4.0
+  },
+  {
+    "id": "i2",
+    "audio_s": 3.5,
+    "gen_s": 4.9
+  },
+  {
+    "id": "i3",
+    "audio_s": 4.7,
+    "gen_s": 5.1
+  },
+  {
+    "id": "m1",
+    "audio_s": 5.5,
+    "gen_s": 6.0
+  },
+  {
+    "id": "a1",
+    "audio_s": 6.2,
+    "gen_s": 6.6
+  },
+  {
+    "id": "a2",
+    "audio_s": 3.8,
+    "gen_s": 4.2
+  },
+  {
+    "id": "a3",
+    "audio_s": 4.9,
+    "gen_s": 5.2
+  },
+  {
+    "id": "a4",
+    "audio_s": 5.5,
+    "gen_s": 5.9
+  },
+  {
+    "id": "a4b",
+    "audio_s": 4.1,
+    "gen_s": 4.6
+  },
+  {
+    "id": "a4c",
+    "audio_s": 4.4,
+    "gen_s": 4.9
+  },
+  {
+    "id": "a4d",
+    "audio_s": 5.7,
+    "gen_s": 6.1
+  },
+  {
+    "id": "a4e",
+    "audio_s": 4.1,
+    "gen_s": 4.6
+  },
+  {
+    "id": "a5",
+    "audio_s": 3.6,
+    "gen_s": 4.8
+  },
+  {
+    "id": "a6",
+    "audio_s": 5.1,
+    "gen_s": 5.6
+  },
+  {
+    "id": "a6b",
+    "audio_s": 5.8,
+    "gen_s": 6.1
+  },
+  {
+    "id": "a7",
+    "audio_s": 5.8,
+    "gen_s": 6.1
+  },
+  {
+    "id": "a8",
+    "audio_s": 3.8,
+    "gen_s": 4.3
+  },
+  {
+    "id": "a9",
+    "audio_s": 3.4,
+    "gen_s": 3.9
+  },
+  {
+    "id": "b1",
+    "audio_s": 2.7,
+    "gen_s": 3.2
+  },
+  {
+    "id": "b2",
+    "audio_s": 4.2,
+    "gen_s": 4.7
+  },
+  {
+    "id": "b3",
+    "audio_s": 4.5,
+    "gen_s": 5.0
+  },
+  {
+    "id": "b4",
+    "audio_s": 5.0,
+    "gen_s": 5.5
+  },
+  {
+    "id": "b5",
+    "audio_s": 3.6,
+    "gen_s": 4.1
+  },
+  {
+    "id": "b6",
+    "audio_s": 4.0,
+    "gen_s": 4.4
+  },
+  {
+    "id": "b7",
+    "audio_s": 3.1,
+    "gen_s": 3.5
+  },
+  {
+    "id": "b8",
+    "audio_s": 4.9,
+    "gen_s": 6.2
+  },
+  {
+    "id": "b9",
+    "audio_s": 2.1,
+    "gen_s": 2.7
+  }
+]
