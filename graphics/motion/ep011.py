@@ -32,7 +32,7 @@ CLOSE = (1.3, 960.0, 440.0)
 FIT720 = dict(scale=1920 / 1312, ox=0.0, oy=25.0)
 
 OUTSIDE = {"a1_campus_arches", "t3_tower_glass", "d6_courthouse", "f2_prison_camp", "f6_texas_road", "c10_mirage",
-           "b13_military_tent"}
+           "b13_military_tent", "d2b_bench_phone"}
 FOG = {"f6_texas_road": dict(floor=0.5, speed=25, haze=0.15, density=0.3),
        "c10_mirage": dict(floor=0.55, speed=28, haze=0.12, density=0.3)}
 LIGHTS = {}          # filled from illustrations/ep011/lights.json once the images exist (every light flickers)
@@ -204,7 +204,7 @@ def build(tl):
     L("t3", P(N.count_up, value=9, prefix="$", suffix=" BILLION", caption="VALUED AT · 2014 · ABOUT", count_for=0.9,
               source="[S22]"))
     L("t4", IL("t4_cinema_screen", "in", kicker="A NEW DOCUMENTARY", statement="“I never lied.”"))
-    L("t5", IL("t5_jury_box_empty", "in", statement="A jury heard something else."))
+    L("t5", IL("t5b_jury_chairs", "in", statement="A jury heard something else."))
     L("t6", P(K.tests_grid, big="12 OF ~300", lit_at=1.2, source="[S11]"),
         IL("t6_twelve_vials", "in", kicker="PER THE TRIAL EVIDENCE", statement="Just twelve."))
     L("t7", ST("This is what the documentary doesn't show you.", S.AMBER, v=2))
@@ -225,10 +225,10 @@ def build(tl):
     # ---------------- ACT 1: THE PROMISE ----------------
     L("a1", IL("a1_campus_arches", "in", kicker="2003 · STANFORD", line="Nineteen years old."),
         P(S.location_card, when="2003", where="A company is born", source="[S1]"))
-    L("a2", IL("a2_startup_garage", "in", kicker="SOON AFTER", statement="She drops out. Theranos."))
+    L("a2", IL("a2b_dorm_desk_leaving", "in", kicker="SOON AFTER", statement="She drops out. Theranos."))
     L("a3", P(S.checklist, title="THE IDEA", items=[(0.3, "No needle in the arm"), (1.5, "No vials")]),
         IL("a3_needle_vials", "left", statement="Simple. And huge."))
-    L("a4", IL("a4_small_machine", "in", kicker="A FEW DROPS · A SMALL MACHINE"),
+    L("a4", IL("a4b_tiny_cartridge", "in", kicker="A FEW DROPS · A SMALL MACHINE"),
         P(S.kinetic, line="Fast. Cheap. From a finger.", highlight=("finger.",)))
     L("a4b", ST("Why did it sound like magic?", v=3))
     L("a4c", IL("a4c_vein_tubes", "in", kicker="A NORMAL BLOOD TEST", statement="A few tubes. Millilitres."))
@@ -306,7 +306,7 @@ def build(tl):
 
     # ---------------- ACT 4: THE VERDICT ----------------
     L("d1", IL("d1_newsroom_night", "in", kicker="2015 · THE WALL STREET JOURNAL", statement="A reporter asks."))
-    L("d2", IL("d2_young_whistleblower", "in", kicker="A SOURCE", statement="Tyler Shultz. Young. Inside.",
+    L("d2", IL("d2b_bench_phone", "in", kicker="A SOURCE", statement="Tyler Shultz. Young. Inside.",
                source="[S23]"))
     L("d2b", P(K.whistle_line, source="[S23]"))
     L("d2c", P(S.dossier, stamp="HIS\nTESTIMONY", lines=[(0.3, "Told his grandfather"), (1.4, "the tests didn't work")],

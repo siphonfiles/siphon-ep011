@@ -58,5 +58,11 @@
   738,
   260,
   "slow"
+ ],
+ "a2b_dorm_desk_leaving": [
+  690,
+  375,
+  150,
+  "flicker"
  ]
 }
