@@ -1,0 +1,25 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep cold blue-teal and near-black shadows, sterile clinical white light, a single crimson red accent used only on the main subject, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, tense restrained mood, fine film grain. No text, no letters, no numbers, no logos, no labels, no brand marks, no flags, no faces.",
+ "images": [
+  {
+   "id": "a2b_dorm_desk_leaving",
+   "seed": 12001,
+   "prompt": "An empty student dorm desk at night lit by a single desk lamp, a closed thick textbook, a packed travel bag on the floor by an open door, no people."
+  },
+  {
+   "id": "a4b_tiny_cartridge",
+   "seed": 12002,
+   "prompt": "A tiny rounded white plastic sample cartridge the size of a matchbox resting on a gloved palm, a small window showing a red drop inside, macro shot, dark sterile background, no machine."
+  },
+  {
+   "id": "t5b_jury_chairs",
+   "seed": 12003,
+   "prompt": "A row of twelve empty wooden chairs in a dim federal courtroom seen low from the side, a single cold shaft of light across the seats, no people at all."
+  },
+  {
+   "id": "d2b_bench_phone",
+   "seed": 12004,
+   "prompt": "An empty bench at night outside a modern glass office building, a smartphone lying face down on the bench, wet pavement reflections, no people."
+  }
+ ]
+}
