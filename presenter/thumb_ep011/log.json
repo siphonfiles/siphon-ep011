@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "thomas",
+    "name": "shocked",
+    "seconds": 46.7,
+    "file": "presenter/thumb_ep011/thomas_shocked.png"
+  },
+  {
+    "kind": "thomas",
+    "name": "doubt",
+    "seconds": 52.8,
+    "file": "presenter/thumb_ep011/thomas_doubt.png"
+  },
+  {
+    "kind": "bg",
+    "name": "camera_wall",
+    "seconds": 19.3,
+    "file": "presenter/thumb_ep011/bg_camera_wall.png"
+  },
+  {
+    "kind": "bg",
+    "name": "blood_vial_screen",
+    "seconds": 19.0,
+    "file": "presenter/thumb_ep011/bg_blood_vial_screen.png"
+  }
+]
