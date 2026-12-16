@@ -17,7 +17,7 @@ AMBER = (79, 195, 200)
 VARIANTS = {
     "A_one_drop_12": ("k1_drop_on_glass", [("300 TESTS.", WHITE), ("HER MACHINE", WHITE), ("RAN 12.", RED)], "ELIZABETH HOLMES", "right", 0.55),
     "B_never_lied": ("t2_drop_falling", [("\"I NEVER", WHITE), ("LIED.\"", WHITE), ("THE RECORD?", RED)], "ELIZABETH HOLMES", "right", 0.62),
-    "C_tested_nothing": ("b6_demo_room", [("THE DEMO", WHITE), ("TESTED", WHITE), ("NOTHING.", RED)], "ELIZABETH HOLMES · THERANOS", "right", 0.30),
+    "C_tested_nothing": ("b6_demo_room", [("THE DEMO", WHITE), ("TESTED", WHITE), ("NOTHING.", RED)], "ELIZABETH HOLMES", "right", 0.30),
 }
 
 
@@ -44,6 +44,14 @@ def fit(lines, max_w, max_h):
     return ImageFont.truetype(FONT, 64), 64
 
 
+def kfit(text, max_w, max_size):
+    for size in range(max_size, 20, -2):
+        kf = ImageFont.truetype(FONT, size)
+        if kf.getbbox(text)[2] <= max_w:
+            return kf
+    return ImageFont.truetype(FONT, 22)
+
+
 os.makedirs(OUT, exist_ok=True)
 for name, (src, lines, kicker, side, fx) in VARIANTS.items():
     img = Image.open(f"{IMG}/{src}.jpg").convert("RGB")
@@ -57,11 +65,16 @@ for name, (src, lines, kicker, side, fx) in VARIANTS.items():
         img = img.resize((W, H), Image.LANCZOS)
     img = shade(img, side)
     if side == "right":
-        f, size = fit(lines, 560, 520)
+        # numele cazului mare (Proprietarul, 16 dec 2026): pe toată lățimea coloanei de text
+        kf = kfit(kicker, 600, 72)
+        ksz = kf.size
+        f, size = fit(lines, 560, 560 - ksz - 24)
         step = int(size * 1.0)
-        y0 = (H - step * len(lines)) // 2 + 30
+        block = ksz + 24 + step * len(lines)
+        ky = (H - block) // 2 + 10
+        y0 = ky + ksz + 24
         xs = [W - 60 - f.getbbox(t)[2] for t, _ in lines]
-        ky, kx_right = y0 - 50, W - 64
+        kx_right = W - 60
     else:
         f, size = fit(lines, 1100, 300)
         step = int(size * 1.0)
@@ -76,11 +89,11 @@ for name, (src, lines, kicker, side, fx) in VARIANTS.items():
     d = ImageDraw.Draw(img)
     for (t, c), x, i in zip(lines, xs, range(len(lines))):
         d.text((x, y0 + i * step), t, font=f, fill=c, stroke_width=3, stroke_fill=(10, 8, 6))
-    kf = ImageFont.truetype(MONO, 30)
     if side == "right":
         kw = kf.getbbox(kicker)[2]
-        d.text((kx_right - kw, ky), kicker, font=kf, fill=AMBER)
+        d.text((kx_right - kw, ky), kicker, font=kf, fill=AMBER, stroke_width=3, stroke_fill=(10, 8, 6))
     else:
+        kf = ImageFont.truetype(MONO, 30)
         kw = kf.getbbox(kicker)[2]
         d.text(((W - kw) // 2, H - 70), kicker, font=kf, fill=AMBER, stroke_width=2, stroke_fill=(0, 0, 0))
     img.save(f"{OUT}/ep011_thumb_{name}.jpg", quality=92)
